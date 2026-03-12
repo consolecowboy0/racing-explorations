@@ -1,0 +1,4496 @@
+{
+  "Austin": {
+    "total_length_m": 5502.5,
+    "num_turns": 12,
+    "longest_straight_m": 1095.3,
+    "tightest_turn_radius_m": 30.0,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 600.1,
+        "start_m": 0.0,
+        "end_m": 600.1
+      },
+      {
+        "type": "turn",
+        "length_m": 99.7,
+        "start_m": 605.1,
+        "end_m": 704.8,
+        "mean_radius_m": 42.8,
+        "min_radius_m": 31.2,
+        "direction": "left",
+        "angle_deg": 135.1
+      },
+      {
+        "type": "straight",
+        "length_m": 120.1,
+        "start_m": 709.8,
+        "end_m": 829.9
+      },
+      {
+        "type": "turn",
+        "length_m": 139.9,
+        "start_m": 834.9,
+        "end_m": 974.8,
+        "mean_radius_m": 124.2,
+        "min_radius_m": 108.0,
+        "direction": "right",
+        "angle_deg": 72.4
+      },
+      {
+        "type": "straight",
+        "length_m": 155.0,
+        "start_m": 979.8,
+        "end_m": 1134.9
+      },
+      {
+        "type": "turn",
+        "length_m": 479.8,
+        "start_m": 1139.9,
+        "end_m": 1619.6,
+        "mean_radius_m": 127.1,
+        "min_radius_m": 69.3,
+        "direction": "left",
+        "angle_deg": 238.7
+      },
+      {
+        "type": "straight",
+        "length_m": 60.0,
+        "start_m": 1624.6,
+        "end_m": 1684.7
+      },
+      {
+        "type": "turn",
+        "length_m": 94.9,
+        "start_m": 1689.7,
+        "end_m": 1784.5,
+        "mean_radius_m": 87.9,
+        "min_radius_m": 66.4,
+        "direction": "left",
+        "angle_deg": 66.0
+      },
+      {
+        "type": "straight",
+        "length_m": 45.0,
+        "start_m": 1789.5,
+        "end_m": 1834.6
+      },
+      {
+        "type": "turn",
+        "length_m": 184.8,
+        "start_m": 1839.6,
+        "end_m": 2024.3,
+        "mean_radius_m": 78.1,
+        "min_radius_m": 56.2,
+        "direction": "right",
+        "angle_deg": 174.0
+      },
+      {
+        "type": "straight",
+        "length_m": 120.0,
+        "start_m": 2029.3,
+        "end_m": 2149.3
+      },
+      {
+        "type": "turn",
+        "length_m": 65.0,
+        "start_m": 2154.3,
+        "end_m": 2219.3,
+        "mean_radius_m": 116.5,
+        "min_radius_m": 108.3,
+        "direction": "left",
+        "angle_deg": 39.1
+      },
+      {
+        "type": "straight",
+        "length_m": 310.1,
+        "start_m": 2224.3,
+        "end_m": 2534.4
+      },
+      {
+        "type": "turn",
+        "length_m": 94.7,
+        "start_m": 2539.4,
+        "end_m": 2634.1,
+        "mean_radius_m": 40.6,
+        "min_radius_m": 30.0,
+        "direction": "left",
+        "angle_deg": 144.8
+      },
+      {
+        "type": "straight",
+        "length_m": 1095.3,
+        "start_m": 2639.1,
+        "end_m": 3734.4
+      },
+      {
+        "type": "turn",
+        "length_m": 94.3,
+        "start_m": 3739.4,
+        "end_m": 3833.7,
+        "mean_radius_m": 46.1,
+        "min_radius_m": 33.8,
+        "direction": "left",
+        "angle_deg": 122.3
+      },
+      {
+        "type": "straight",
+        "length_m": 115.0,
+        "start_m": 3838.7,
+        "end_m": 3953.7
+      },
+      {
+        "type": "turn",
+        "length_m": 384.2,
+        "start_m": 3958.7,
+        "end_m": 4343.0,
+        "mean_radius_m": 59.8,
+        "min_radius_m": 31.5,
+        "direction": "right",
+        "angle_deg": 376.0
+      },
+      {
+        "type": "straight",
+        "length_m": 125.0,
+        "start_m": 4348.0,
+        "end_m": 4473.0
+      },
+      {
+        "type": "turn",
+        "length_m": 369.8,
+        "start_m": 4478.0,
+        "end_m": 4847.8,
+        "mean_radius_m": 128.7,
+        "min_radius_m": 88.3,
+        "direction": "right",
+        "angle_deg": 167.7
+      },
+      {
+        "type": "straight",
+        "length_m": 155.0,
+        "start_m": 4852.8,
+        "end_m": 5007.8
+      },
+      {
+        "type": "turn",
+        "length_m": 90.0,
+        "start_m": 5012.8,
+        "end_m": 5102.8,
+        "mean_radius_m": 79.8,
+        "min_radius_m": 60.6,
+        "direction": "left",
+        "angle_deg": 73.0
+      },
+      {
+        "type": "straight",
+        "length_m": 190.0,
+        "start_m": 5107.8,
+        "end_m": 5297.8
+      },
+      {
+        "type": "turn",
+        "length_m": 99.7,
+        "start_m": 5302.8,
+        "end_m": 5402.5,
+        "mean_radius_m": 50.1,
+        "min_radius_m": 34.8,
+        "direction": "left",
+        "angle_deg": 118.3
+      },
+      {
+        "type": "straight",
+        "length_m": 95.0,
+        "start_m": 5407.5,
+        "end_m": 5502.5
+      }
+    ]
+  },
+  "BrandsHatch": {
+    "total_length_m": 3899.5,
+    "num_turns": 11,
+    "longest_straight_m": 635.4,
+    "tightest_turn_radius_m": 32.7,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 185.0,
+        "start_m": 0.0,
+        "end_m": 185.0
+      },
+      {
+        "type": "turn",
+        "length_m": 154.9,
+        "start_m": 190.0,
+        "end_m": 345.0,
+        "mean_radius_m": 111.2,
+        "min_radius_m": 80.8,
+        "direction": "right",
+        "angle_deg": 79.8
+      },
+      {
+        "type": "straight",
+        "length_m": 180.1,
+        "start_m": 349.9,
+        "end_m": 530.0
+      },
+      {
+        "type": "turn",
+        "length_m": 149.5,
+        "start_m": 535.0,
+        "end_m": 684.5,
+        "mean_radius_m": 51.4,
+        "min_radius_m": 32.7,
+        "direction": "right",
+        "angle_deg": 173.9
+      },
+      {
+        "type": "straight",
+        "length_m": 75.0,
+        "start_m": 689.5,
+        "end_m": 764.6
+      },
+      {
+        "type": "turn",
+        "length_m": 144.8,
+        "start_m": 769.6,
+        "end_m": 914.4,
+        "mean_radius_m": 90.3,
+        "min_radius_m": 51.6,
+        "direction": "left",
+        "angle_deg": 86.1
+      },
+      {
+        "type": "straight",
+        "length_m": 235.1,
+        "start_m": 919.4,
+        "end_m": 1154.5
+      },
+      {
+        "type": "turn",
+        "length_m": 174.7,
+        "start_m": 1159.5,
+        "end_m": 1334.2,
+        "mean_radius_m": 79.9,
+        "min_radius_m": 53.3,
+        "direction": "left",
+        "angle_deg": 133.7
+      },
+      {
+        "type": "straight",
+        "length_m": 635.4,
+        "start_m": 1339.2,
+        "end_m": 1974.6
+      },
+      {
+        "type": "turn",
+        "length_m": 130.0,
+        "start_m": 1979.5,
+        "end_m": 2109.5,
+        "mean_radius_m": 114.0,
+        "min_radius_m": 92.4,
+        "direction": "right",
+        "angle_deg": 70.2
+      },
+      {
+        "type": "straight",
+        "length_m": 195.1,
+        "start_m": 2114.5,
+        "end_m": 2309.6
+      },
+      {
+        "type": "turn",
+        "length_m": 84.9,
+        "start_m": 2314.6,
+        "end_m": 2399.6,
+        "mean_radius_m": 88.9,
+        "min_radius_m": 68.1,
+        "direction": "right",
+        "angle_deg": 61.5
+      },
+      {
+        "type": "straight",
+        "length_m": 45.0,
+        "start_m": 2404.6,
+        "end_m": 2449.6
+      },
+      {
+        "type": "turn",
+        "length_m": 49.9,
+        "start_m": 2454.6,
+        "end_m": 2504.5,
+        "mean_radius_m": 159.0,
+        "min_radius_m": 147.7,
+        "direction": "right",
+        "angle_deg": 27.4
+      },
+      {
+        "type": "straight",
+        "length_m": 95.1,
+        "start_m": 2509.5,
+        "end_m": 2604.6
+      },
+      {
+        "type": "turn",
+        "length_m": 39.9,
+        "start_m": 2609.6,
+        "end_m": 2649.5,
+        "mean_radius_m": 176.7,
+        "min_radius_m": 167.4,
+        "direction": "right",
+        "angle_deg": 16.1
+      },
+      {
+        "type": "straight",
+        "length_m": 55.0,
+        "start_m": 2654.5,
+        "end_m": 2709.5
+      },
+      {
+        "type": "turn",
+        "length_m": 75.0,
+        "start_m": 2714.5,
+        "end_m": 2789.5,
+        "mean_radius_m": 106.5,
+        "min_radius_m": 92.5,
+        "direction": "right",
+        "angle_deg": 44.0
+      },
+      {
+        "type": "straight",
+        "length_m": 150.0,
+        "start_m": 2794.5,
+        "end_m": 2944.5
+      },
+      {
+        "type": "turn",
+        "length_m": 94.9,
+        "start_m": 2949.5,
+        "end_m": 3044.4,
+        "mean_radius_m": 73.3,
+        "min_radius_m": 53.4,
+        "direction": "left",
+        "angle_deg": 82.1
+      },
+      {
+        "type": "straight",
+        "length_m": 340.2,
+        "start_m": 3049.4,
+        "end_m": 3389.6
+      },
+      {
+        "type": "turn",
+        "length_m": 149.8,
+        "start_m": 3394.6,
+        "end_m": 3544.4,
+        "mean_radius_m": 107.7,
+        "min_radius_m": 75.2,
+        "direction": "right",
+        "angle_deg": 82.9
+      },
+      {
+        "type": "straight",
+        "length_m": 350.1,
+        "start_m": 3549.4,
+        "end_m": 3899.5
+      }
+    ]
+  },
+  "Budapest": {
+    "total_length_m": 4371.9,
+    "num_turns": 12,
+    "longest_straight_m": 580.0,
+    "tightest_turn_radius_m": 32.4,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 580.0,
+        "start_m": 0.0,
+        "end_m": 580.0
+      },
+      {
+        "type": "turn",
+        "length_m": 109.6,
+        "start_m": 585.0,
+        "end_m": 694.6,
+        "mean_radius_m": 47.6,
+        "min_radius_m": 32.4,
+        "direction": "right",
+        "angle_deg": 141.0
+      },
+      {
+        "type": "straight",
+        "length_m": 364.9,
+        "start_m": 699.6,
+        "end_m": 1064.5
+      },
+      {
+        "type": "turn",
+        "length_m": 169.7,
+        "start_m": 1069.5,
+        "end_m": 1239.2,
+        "mean_radius_m": 65.3,
+        "min_radius_m": 43.2,
+        "direction": "left",
+        "angle_deg": 157.4
+      },
+      {
+        "type": "straight",
+        "length_m": 55.0,
+        "start_m": 1244.2,
+        "end_m": 1299.2
+      },
+      {
+        "type": "turn",
+        "length_m": 74.9,
+        "start_m": 1304.2,
+        "end_m": 1379.2,
+        "mean_radius_m": 91.9,
+        "min_radius_m": 77.9,
+        "direction": "right",
+        "angle_deg": 54.8
+      },
+      {
+        "type": "straight",
+        "length_m": 394.9,
+        "start_m": 1384.2,
+        "end_m": 1779.1
+      },
+      {
+        "type": "turn",
+        "length_m": 74.9,
+        "start_m": 1784.1,
+        "end_m": 1859.1,
+        "mean_radius_m": 90.6,
+        "min_radius_m": 69.8,
+        "direction": "left",
+        "angle_deg": 59.6
+      },
+      {
+        "type": "straight",
+        "length_m": 120.0,
+        "start_m": 1864.1,
+        "end_m": 1984.1
+      },
+      {
+        "type": "turn",
+        "length_m": 169.6,
+        "start_m": 1989.1,
+        "end_m": 2158.7,
+        "mean_radius_m": 75.3,
+        "min_radius_m": 59.2,
+        "direction": "right",
+        "angle_deg": 137.3
+      },
+      {
+        "type": "straight",
+        "length_m": 179.9,
+        "start_m": 2163.7,
+        "end_m": 2343.6
+      },
+      {
+        "type": "turn",
+        "length_m": 119.6,
+        "start_m": 2348.6,
+        "end_m": 2468.2,
+        "mean_radius_m": 86.8,
+        "min_radius_m": 48.6,
+        "direction": "right",
+        "angle_deg": 117.3
+      },
+      {
+        "type": "straight",
+        "length_m": 80.0,
+        "start_m": 2473.2,
+        "end_m": 2553.2
+      },
+      {
+        "type": "turn",
+        "length_m": 234.6,
+        "start_m": 2558.2,
+        "end_m": 2792.9,
+        "mean_radius_m": 87.0,
+        "min_radius_m": 51.2,
+        "direction": "left",
+        "angle_deg": 162.2
+      },
+      {
+        "type": "straight",
+        "length_m": 105.0,
+        "start_m": 2797.9,
+        "end_m": 2902.9
+      },
+      {
+        "type": "turn",
+        "length_m": 64.9,
+        "start_m": 2907.9,
+        "end_m": 2972.9,
+        "mean_radius_m": 131.8,
+        "min_radius_m": 110.9,
+        "direction": "left",
+        "angle_deg": 35.6
+      },
+      {
+        "type": "straight",
+        "length_m": 84.9,
+        "start_m": 2977.9,
+        "end_m": 3062.8
+      },
+      {
+        "type": "turn",
+        "length_m": 109.9,
+        "start_m": 3067.8,
+        "end_m": 3177.7,
+        "mean_radius_m": 98.3,
+        "min_radius_m": 71.0,
+        "direction": "right",
+        "angle_deg": 72.8
+      },
+      {
+        "type": "straight",
+        "length_m": 305.0,
+        "start_m": 3182.7,
+        "end_m": 3487.7
+      },
+      {
+        "type": "turn",
+        "length_m": 94.9,
+        "start_m": 3492.7,
+        "end_m": 3587.6,
+        "mean_radius_m": 60.9,
+        "min_radius_m": 44.5,
+        "direction": "right",
+        "angle_deg": 96.0
+      },
+      {
+        "type": "straight",
+        "length_m": 115.0,
+        "start_m": 3592.6,
+        "end_m": 3707.6
+      },
+      {
+        "type": "turn",
+        "length_m": 174.7,
+        "start_m": 3712.6,
+        "end_m": 3887.3,
+        "mean_radius_m": 57.6,
+        "min_radius_m": 38.2,
+        "direction": "left",
+        "angle_deg": 181.9
+      },
+      {
+        "type": "straight",
+        "length_m": 85.0,
+        "start_m": 3892.3,
+        "end_m": 3977.3
+      },
+      {
+        "type": "turn",
+        "length_m": 219.6,
+        "start_m": 3982.2,
+        "end_m": 4201.9,
+        "mean_radius_m": 74.3,
+        "min_radius_m": 59.3,
+        "direction": "right",
+        "angle_deg": 177.4
+      },
+      {
+        "type": "straight",
+        "length_m": 165.0,
+        "start_m": 4206.9,
+        "end_m": 4371.9
+      }
+    ]
+  },
+  "Catalunya": {
+    "total_length_m": 4644.8,
+    "num_turns": 12,
+    "longest_straight_m": 784.8,
+    "tightest_turn_radius_m": 29.6,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 784.8,
+        "start_m": 0.0,
+        "end_m": 784.8
+      },
+      {
+        "type": "turn",
+        "length_m": 194.5,
+        "start_m": 789.8,
+        "end_m": 984.3,
+        "mean_radius_m": 82.8,
+        "min_radius_m": 47.3,
+        "direction": "right",
+        "angle_deg": 150.9
+      },
+      {
+        "type": "straight",
+        "length_m": 65.0,
+        "start_m": 989.4,
+        "end_m": 1054.4
+      },
+      {
+        "type": "turn",
+        "length_m": 264.7,
+        "start_m": 1059.4,
+        "end_m": 1324.0,
+        "mean_radius_m": 126.4,
+        "min_radius_m": 99.2,
+        "direction": "right",
+        "angle_deg": 125.4
+      },
+      {
+        "type": "straight",
+        "length_m": 324.9,
+        "start_m": 1329.0,
+        "end_m": 1653.9
+      },
+      {
+        "type": "turn",
+        "length_m": 244.4,
+        "start_m": 1659.0,
+        "end_m": 1903.4,
+        "mean_radius_m": 83.6,
+        "min_radius_m": 54.0,
+        "direction": "right",
+        "angle_deg": 175.0
+      },
+      {
+        "type": "straight",
+        "length_m": 150.0,
+        "start_m": 1908.4,
+        "end_m": 2058.4
+      },
+      {
+        "type": "turn",
+        "length_m": 129.7,
+        "start_m": 2063.4,
+        "end_m": 2193.1,
+        "mean_radius_m": 54.5,
+        "min_radius_m": 35.1,
+        "direction": "left",
+        "angle_deg": 149.5
+      },
+      {
+        "type": "straight",
+        "length_m": 155.0,
+        "start_m": 2198.1,
+        "end_m": 2353.1
+      },
+      {
+        "type": "turn",
+        "length_m": 15.0,
+        "start_m": 2358.0,
+        "end_m": 2373.0,
+        "mean_radius_m": 192.3,
+        "min_radius_m": 190.6,
+        "direction": "left",
+        "angle_deg": 3.0
+      },
+      {
+        "type": "straight",
+        "length_m": 119.9,
+        "start_m": 2378.1,
+        "end_m": 2498.0
+      },
+      {
+        "type": "turn",
+        "length_m": 169.7,
+        "start_m": 2503.0,
+        "end_m": 2672.7,
+        "mean_radius_m": 91.8,
+        "min_radius_m": 48.3,
+        "direction": "left",
+        "angle_deg": 123.2
+      },
+      {
+        "type": "straight",
+        "length_m": 155.0,
+        "start_m": 2677.7,
+        "end_m": 2832.7
+      },
+      {
+        "type": "turn",
+        "length_m": 139.8,
+        "start_m": 2837.7,
+        "end_m": 2977.5,
+        "mean_radius_m": 107.4,
+        "min_radius_m": 86.9,
+        "direction": "right",
+        "angle_deg": 82.2
+      },
+      {
+        "type": "straight",
+        "length_m": 444.8,
+        "start_m": 2982.5,
+        "end_m": 3427.3
+      },
+      {
+        "type": "turn",
+        "length_m": 109.6,
+        "start_m": 3432.3,
+        "end_m": 3541.9,
+        "mean_radius_m": 46.4,
+        "min_radius_m": 29.6,
+        "direction": "left",
+        "angle_deg": 141.2
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 3546.9,
+        "end_m": 3581.9
+      },
+      {
+        "type": "turn",
+        "length_m": 279.4,
+        "start_m": 3586.9,
+        "end_m": 3866.3,
+        "mean_radius_m": 76.6,
+        "min_radius_m": 55.0,
+        "direction": "left",
+        "angle_deg": 224.5
+      },
+      {
+        "type": "straight",
+        "length_m": 94.9,
+        "start_m": 3871.3,
+        "end_m": 3966.3
+      },
+      {
+        "type": "turn",
+        "length_m": 84.8,
+        "start_m": 3971.3,
+        "end_m": 4056.1,
+        "mean_radius_m": 68.8,
+        "min_radius_m": 53.3,
+        "direction": "right",
+        "angle_deg": 75.3
+      },
+      {
+        "type": "straight",
+        "length_m": 39.8,
+        "start_m": 4061.1,
+        "end_m": 4100.9
+      },
+      {
+        "type": "turn",
+        "length_m": 119.2,
+        "start_m": 4105.9,
+        "end_m": 4225.1,
+        "mean_radius_m": 75.5,
+        "min_radius_m": 45.6,
+        "direction": "left",
+        "angle_deg": 124.8
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 4230.1,
+        "end_m": 4265.1
+      },
+      {
+        "type": "turn",
+        "length_m": 144.8,
+        "start_m": 4270.1,
+        "end_m": 4414.9,
+        "mean_radius_m": 105.7,
+        "min_radius_m": 81.7,
+        "direction": "right",
+        "angle_deg": 87.5
+      },
+      {
+        "type": "straight",
+        "length_m": 224.9,
+        "start_m": 4419.9,
+        "end_m": 4644.8
+      }
+    ]
+  },
+  "Hockenheim": {
+    "total_length_m": 4564.2,
+    "num_turns": 8,
+    "longest_straight_m": 1025.5,
+    "tightest_turn_radius_m": 24.5,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 225.1,
+        "start_m": 0.0,
+        "end_m": 225.1
+      },
+      {
+        "type": "turn",
+        "length_m": 74.8,
+        "start_m": 230.1,
+        "end_m": 304.9,
+        "mean_radius_m": 87.4,
+        "min_radius_m": 75.8,
+        "direction": "right",
+        "angle_deg": 52.1
+      },
+      {
+        "type": "straight",
+        "length_m": 480.3,
+        "start_m": 309.9,
+        "end_m": 790.2
+      },
+      {
+        "type": "turn",
+        "length_m": 219.7,
+        "start_m": 795.2,
+        "end_m": 1014.9,
+        "mean_radius_m": 72.3,
+        "min_radius_m": 35.4,
+        "direction": "right",
+        "angle_deg": 185.2
+      },
+      {
+        "type": "straight",
+        "length_m": 1025.5,
+        "start_m": 1019.9,
+        "end_m": 2045.4
+      },
+      {
+        "type": "turn",
+        "length_m": 99.3,
+        "start_m": 2050.4,
+        "end_m": 2149.7,
+        "mean_radius_m": 35.3,
+        "min_radius_m": 24.5,
+        "direction": "right",
+        "angle_deg": 171.3
+      },
+      {
+        "type": "straight",
+        "length_m": 350.2,
+        "start_m": 2154.7,
+        "end_m": 2504.9
+      },
+      {
+        "type": "turn",
+        "length_m": 69.8,
+        "start_m": 2509.9,
+        "end_m": 2579.8,
+        "mean_radius_m": 120.7,
+        "min_radius_m": 103.9,
+        "direction": "right",
+        "angle_deg": 39.8
+      },
+      {
+        "type": "straight",
+        "length_m": 195.1,
+        "start_m": 2584.8,
+        "end_m": 2779.9
+      },
+      {
+        "type": "turn",
+        "length_m": 289.5,
+        "start_m": 2784.9,
+        "end_m": 3074.4,
+        "mean_radius_m": 79.9,
+        "min_radius_m": 41.7,
+        "direction": "left",
+        "angle_deg": 219.3
+      },
+      {
+        "type": "straight",
+        "length_m": 315.2,
+        "start_m": 3079.4,
+        "end_m": 3394.6
+      },
+      {
+        "type": "turn",
+        "length_m": 120.0,
+        "start_m": 3399.6,
+        "end_m": 3519.6,
+        "mean_radius_m": 94.0,
+        "min_radius_m": 62.4,
+        "direction": "right",
+        "angle_deg": 79.3
+      },
+      {
+        "type": "straight",
+        "length_m": 190.1,
+        "start_m": 3524.6,
+        "end_m": 3714.7
+      },
+      {
+        "type": "turn",
+        "length_m": 154.8,
+        "start_m": 3719.7,
+        "end_m": 3874.5,
+        "mean_radius_m": 59.8,
+        "min_radius_m": 40.1,
+        "direction": "left",
+        "angle_deg": 157.9
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 3879.5,
+        "end_m": 3914.5
+      },
+      {
+        "type": "turn",
+        "length_m": 434.6,
+        "start_m": 3919.5,
+        "end_m": 4354.1,
+        "mean_radius_m": 100.3,
+        "min_radius_m": 48.9,
+        "direction": "left",
+        "angle_deg": 262.4
+      },
+      {
+        "type": "straight",
+        "length_m": 205.1,
+        "start_m": 4359.1,
+        "end_m": 4564.2
+      }
+    ]
+  },
+  "IMS": {
+    "total_length_m": 4017.3,
+    "num_turns": 0,
+    "longest_straight_m": 4017.3,
+    "tightest_turn_radius_m": Infinity,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 4017.3,
+        "start_m": 0.0,
+        "end_m": 4017.3
+      }
+    ]
+  },
+  "Melbourne": {
+    "total_length_m": 5293.7,
+    "num_turns": 14,
+    "longest_straight_m": 630.0,
+    "tightest_turn_radius_m": 38.2,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 330.1,
+        "start_m": 0.0,
+        "end_m": 330.1
+      },
+      {
+        "type": "turn",
+        "length_m": 219.8,
+        "start_m": 335.1,
+        "end_m": 554.9,
+        "mean_radius_m": 103.0,
+        "min_radius_m": 56.0,
+        "direction": "right",
+        "angle_deg": 131.5
+      },
+      {
+        "type": "straight",
+        "length_m": 495.2,
+        "start_m": 559.9,
+        "end_m": 1055.1
+      },
+      {
+        "type": "turn",
+        "length_m": 94.9,
+        "start_m": 1060.1,
+        "end_m": 1155.0,
+        "mean_radius_m": 54.1,
+        "min_radius_m": 38.2,
+        "direction": "right",
+        "angle_deg": 104.3
+      },
+      {
+        "type": "straight",
+        "length_m": 45.1,
+        "start_m": 1159.9,
+        "end_m": 1205.0
+      },
+      {
+        "type": "turn",
+        "length_m": 84.9,
+        "start_m": 1209.9,
+        "end_m": 1294.8,
+        "mean_radius_m": 67.5,
+        "min_radius_m": 50.3,
+        "direction": "left",
+        "angle_deg": 84.3
+      },
+      {
+        "type": "straight",
+        "length_m": 125.0,
+        "start_m": 1299.8,
+        "end_m": 1424.9
+      },
+      {
+        "type": "turn",
+        "length_m": 79.8,
+        "start_m": 1429.9,
+        "end_m": 1509.6,
+        "mean_radius_m": 93.2,
+        "min_radius_m": 74.6,
+        "direction": "right",
+        "angle_deg": 51.7
+      },
+      {
+        "type": "straight",
+        "length_m": 340.1,
+        "start_m": 1514.6,
+        "end_m": 1854.7
+      },
+      {
+        "type": "turn",
+        "length_m": 159.6,
+        "start_m": 1859.7,
+        "end_m": 2019.3,
+        "mean_radius_m": 93.6,
+        "min_radius_m": 52.3,
+        "direction": "right",
+        "angle_deg": 97.2
+      },
+      {
+        "type": "straight",
+        "length_m": 55.1,
+        "start_m": 2024.3,
+        "end_m": 2079.4
+      },
+      {
+        "type": "turn",
+        "length_m": 40.0,
+        "start_m": 2084.4,
+        "end_m": 2124.3,
+        "mean_radius_m": 192.7,
+        "min_radius_m": 187.9,
+        "direction": "right",
+        "angle_deg": 12.2
+      },
+      {
+        "type": "straight",
+        "length_m": 60.1,
+        "start_m": 2129.3,
+        "end_m": 2189.4
+      },
+      {
+        "type": "turn",
+        "length_m": 75.0,
+        "start_m": 2194.4,
+        "end_m": 2269.4,
+        "mean_radius_m": 189.0,
+        "min_radius_m": 180.9,
+        "direction": "right",
+        "angle_deg": 23.1
+      },
+      {
+        "type": "straight",
+        "length_m": 245.0,
+        "start_m": 2274.4,
+        "end_m": 2519.5
+      },
+      {
+        "type": "turn",
+        "length_m": 159.6,
+        "start_m": 2524.5,
+        "end_m": 2684.1,
+        "mean_radius_m": 73.4,
+        "min_radius_m": 45.7,
+        "direction": "right",
+        "angle_deg": 132.6
+      },
+      {
+        "type": "straight",
+        "length_m": 630.0,
+        "start_m": 2689.1,
+        "end_m": 3319.1
+      },
+      {
+        "type": "turn",
+        "length_m": 75.0,
+        "start_m": 3324.1,
+        "end_m": 3399.1,
+        "mean_radius_m": 104.1,
+        "min_radius_m": 84.3,
+        "direction": "left",
+        "angle_deg": 49.7
+      },
+      {
+        "type": "straight",
+        "length_m": 40.0,
+        "start_m": 3404.1,
+        "end_m": 3444.1
+      },
+      {
+        "type": "turn",
+        "length_m": 69.9,
+        "start_m": 3449.2,
+        "end_m": 3519.1,
+        "mean_radius_m": 90.8,
+        "min_radius_m": 81.3,
+        "direction": "right",
+        "angle_deg": 50.0
+      },
+      {
+        "type": "straight",
+        "length_m": 605.1,
+        "start_m": 3524.1,
+        "end_m": 4129.2
+      },
+      {
+        "type": "turn",
+        "length_m": 74.6,
+        "start_m": 4134.2,
+        "end_m": 4208.8,
+        "mean_radius_m": 52.8,
+        "min_radius_m": 47.6,
+        "direction": "right",
+        "angle_deg": 82.0
+      },
+      {
+        "type": "straight",
+        "length_m": 155.1,
+        "start_m": 4213.8,
+        "end_m": 4368.8
+      },
+      {
+        "type": "turn",
+        "length_m": 114.9,
+        "start_m": 4373.8,
+        "end_m": 4488.8,
+        "mean_radius_m": 90.8,
+        "min_radius_m": 64.5,
+        "direction": "right",
+        "angle_deg": 83.5
+      },
+      {
+        "type": "straight",
+        "length_m": 140.0,
+        "start_m": 4493.8,
+        "end_m": 4633.8
+      },
+      {
+        "type": "turn",
+        "length_m": 89.9,
+        "start_m": 4638.8,
+        "end_m": 4728.7,
+        "mean_radius_m": 49.8,
+        "min_radius_m": 38.4,
+        "direction": "left",
+        "angle_deg": 107.0
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 4733.7,
+        "end_m": 4768.7
+      },
+      {
+        "type": "turn",
+        "length_m": 124.9,
+        "start_m": 4773.7,
+        "end_m": 4898.6,
+        "mean_radius_m": 86.0,
+        "min_radius_m": 60.9,
+        "direction": "right",
+        "angle_deg": 92.8
+      },
+      {
+        "type": "straight",
+        "length_m": 390.1,
+        "start_m": 4903.6,
+        "end_m": 5293.7
+      }
+    ]
+  },
+  "MexicoCity": {
+    "total_length_m": 4292.2,
+    "num_turns": 8,
+    "longest_straight_m": 940.5,
+    "tightest_turn_radius_m": 30.1,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 940.5,
+        "start_m": 0.0,
+        "end_m": 940.5
+      },
+      {
+        "type": "turn",
+        "length_m": 219.0,
+        "start_m": 945.5,
+        "end_m": 1164.5,
+        "mean_radius_m": 66.6,
+        "min_radius_m": 45.5,
+        "direction": "right",
+        "angle_deg": 229.2
+      },
+      {
+        "type": "straight",
+        "length_m": 610.3,
+        "start_m": 1169.4,
+        "end_m": 1779.8
+      },
+      {
+        "type": "turn",
+        "length_m": 154.4,
+        "start_m": 1784.8,
+        "end_m": 1939.2,
+        "mean_radius_m": 48.0,
+        "min_radius_m": 37.3,
+        "direction": "left",
+        "angle_deg": 201.7
+      },
+      {
+        "type": "straight",
+        "length_m": 45.0,
+        "start_m": 1944.2,
+        "end_m": 1989.2
+      },
+      {
+        "type": "turn",
+        "length_m": 104.8,
+        "start_m": 1994.2,
+        "end_m": 2099.0,
+        "mean_radius_m": 47.2,
+        "min_radius_m": 31.3,
+        "direction": "right",
+        "angle_deg": 133.7
+      },
+      {
+        "type": "straight",
+        "length_m": 235.1,
+        "start_m": 2104.0,
+        "end_m": 2339.1
+      },
+      {
+        "type": "turn",
+        "length_m": 289.7,
+        "start_m": 2344.1,
+        "end_m": 2633.8,
+        "mean_radius_m": 117.2,
+        "min_radius_m": 64.4,
+        "direction": "left",
+        "angle_deg": 152.3
+      },
+      {
+        "type": "straight",
+        "length_m": 80.1,
+        "start_m": 2638.8,
+        "end_m": 2718.8
+      },
+      {
+        "type": "turn",
+        "length_m": 174.5,
+        "start_m": 2723.9,
+        "end_m": 2898.4,
+        "mean_radius_m": 102.6,
+        "min_radius_m": 63.1,
+        "direction": "right",
+        "angle_deg": 114.7
+      },
+      {
+        "type": "straight",
+        "length_m": 110.1,
+        "start_m": 2903.4,
+        "end_m": 3013.4
+      },
+      {
+        "type": "turn",
+        "length_m": 45.0,
+        "start_m": 3018.4,
+        "end_m": 3063.4,
+        "mean_radius_m": 190.7,
+        "min_radius_m": 185.7,
+        "direction": "left",
+        "angle_deg": 6.5
+      },
+      {
+        "type": "straight",
+        "length_m": 310.2,
+        "start_m": 3073.4,
+        "end_m": 3383.6
+      },
+      {
+        "type": "turn",
+        "length_m": 79.6,
+        "start_m": 3388.7,
+        "end_m": 3468.3,
+        "mean_radius_m": 63.0,
+        "min_radius_m": 52.8,
+        "direction": "right",
+        "angle_deg": 79.1
+      },
+      {
+        "type": "straight",
+        "length_m": 85.0,
+        "start_m": 3473.3,
+        "end_m": 3558.3
+      },
+      {
+        "type": "turn",
+        "length_m": 428.8,
+        "start_m": 3563.3,
+        "end_m": 3992.0,
+        "mean_radius_m": 72.6,
+        "min_radius_m": 30.1,
+        "direction": "left",
+        "angle_deg": 384.9
+      },
+      {
+        "type": "straight",
+        "length_m": 295.1,
+        "start_m": 3997.1,
+        "end_m": 4292.2
+      }
+    ]
+  },
+  "Montreal": {
+    "total_length_m": 4352.5,
+    "num_turns": 9,
+    "longest_straight_m": 1020.1,
+    "tightest_turn_radius_m": 23.5,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 210.0,
+        "start_m": 0.0,
+        "end_m": 210.0
+      },
+      {
+        "type": "turn",
+        "length_m": 209.7,
+        "start_m": 215.0,
+        "end_m": 424.6,
+        "mean_radius_m": 55.8,
+        "min_radius_m": 31.8,
+        "direction": "left",
+        "angle_deg": 247.5
+      },
+      {
+        "type": "straight",
+        "length_m": 259.9,
+        "start_m": 429.6,
+        "end_m": 689.6
+      },
+      {
+        "type": "turn",
+        "length_m": 134.8,
+        "start_m": 694.6,
+        "end_m": 829.3,
+        "mean_radius_m": 89.6,
+        "min_radius_m": 60.4,
+        "direction": "right",
+        "angle_deg": 121.5
+      },
+      {
+        "type": "straight",
+        "length_m": 139.9,
+        "start_m": 834.3,
+        "end_m": 974.3
+      },
+      {
+        "type": "turn",
+        "length_m": 99.9,
+        "start_m": 979.2,
+        "end_m": 1079.1,
+        "mean_radius_m": 141.9,
+        "min_radius_m": 115.5,
+        "direction": "right",
+        "angle_deg": 46.4
+      },
+      {
+        "type": "straight",
+        "length_m": 125.1,
+        "start_m": 1084.1,
+        "end_m": 1209.2
+      },
+      {
+        "type": "turn",
+        "length_m": 204.7,
+        "start_m": 1214.2,
+        "end_m": 1418.9,
+        "mean_radius_m": 74.3,
+        "min_radius_m": 39.0,
+        "direction": "left",
+        "angle_deg": 190.1
+      },
+      {
+        "type": "straight",
+        "length_m": 550.0,
+        "start_m": 1423.9,
+        "end_m": 1973.9
+      },
+      {
+        "type": "turn",
+        "length_m": 139.4,
+        "start_m": 1978.9,
+        "end_m": 2118.3,
+        "mean_radius_m": 82.2,
+        "min_radius_m": 53.9,
+        "direction": "right",
+        "angle_deg": 113.7
+      },
+      {
+        "type": "straight",
+        "length_m": 525.0,
+        "start_m": 2123.3,
+        "end_m": 2648.2
+      },
+      {
+        "type": "turn",
+        "length_m": 109.8,
+        "start_m": 2653.2,
+        "end_m": 2763.0,
+        "mean_radius_m": 35.9,
+        "min_radius_m": 23.5,
+        "direction": "right",
+        "angle_deg": 182.7
+      },
+      {
+        "type": "straight",
+        "length_m": 45.0,
+        "start_m": 2768.0,
+        "end_m": 2813.0
+      },
+      {
+        "type": "turn",
+        "length_m": 24.9,
+        "start_m": 2818.0,
+        "end_m": 2842.8,
+        "mean_radius_m": 189.3,
+        "min_radius_m": 181.6,
+        "direction": "left",
+        "angle_deg": 12.5
+      },
+      {
+        "type": "straight",
+        "length_m": 1020.1,
+        "start_m": 2847.8,
+        "end_m": 3867.9
+      },
+      {
+        "type": "turn",
+        "length_m": 30.2,
+        "start_m": 3872.9,
+        "end_m": 3903.1,
+        "mean_radius_m": 69.1,
+        "min_radius_m": 52.3,
+        "direction": "right",
+        "angle_deg": 12.9
+      },
+      {
+        "type": "straight",
+        "length_m": 34.7,
+        "start_m": 3908.1,
+        "end_m": 3942.8
+      },
+      {
+        "type": "turn",
+        "length_m": 30.0,
+        "start_m": 3947.4,
+        "end_m": 3977.4,
+        "mean_radius_m": 70.6,
+        "min_radius_m": 53.1,
+        "direction": "left",
+        "angle_deg": 9.0
+      },
+      {
+        "type": "straight",
+        "length_m": 370.1,
+        "start_m": 3982.4,
+        "end_m": 4352.5
+      }
+    ]
+  },
+  "Monza": {
+    "total_length_m": 5785.2,
+    "num_turns": 6,
+    "longest_straight_m": 1084.2,
+    "tightest_turn_radius_m": 35.9,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 889.6,
+        "start_m": 0.0,
+        "end_m": 889.6
+      },
+      {
+        "type": "turn",
+        "length_m": 119.2,
+        "start_m": 894.6,
+        "end_m": 1013.8,
+        "mean_radius_m": 63.4,
+        "min_radius_m": 35.9,
+        "direction": "right",
+        "angle_deg": 160.6
+      },
+      {
+        "type": "straight",
+        "length_m": 1084.2,
+        "start_m": 1018.8,
+        "end_m": 2103.0
+      },
+      {
+        "type": "turn",
+        "length_m": 114.5,
+        "start_m": 2108.0,
+        "end_m": 2222.5,
+        "mean_radius_m": 92.7,
+        "min_radius_m": 55.0,
+        "direction": "left",
+        "angle_deg": 105.1
+      },
+      {
+        "type": "straight",
+        "length_m": 254.9,
+        "start_m": 2227.5,
+        "end_m": 2482.3
+      },
+      {
+        "type": "turn",
+        "length_m": 144.9,
+        "start_m": 2487.3,
+        "end_m": 2632.2,
+        "mean_radius_m": 91.0,
+        "min_radius_m": 69.4,
+        "direction": "right",
+        "angle_deg": 99.5
+      },
+      {
+        "type": "straight",
+        "length_m": 194.9,
+        "start_m": 2637.2,
+        "end_m": 2832.1
+      },
+      {
+        "type": "turn",
+        "length_m": 89.9,
+        "start_m": 2837.1,
+        "end_m": 2927.0,
+        "mean_radius_m": 85.7,
+        "min_radius_m": 62.8,
+        "direction": "right",
+        "angle_deg": 66.2
+      },
+      {
+        "type": "straight",
+        "length_m": 979.5,
+        "start_m": 2932.0,
+        "end_m": 3911.5
+      },
+      {
+        "type": "turn",
+        "length_m": 264.7,
+        "start_m": 3916.5,
+        "end_m": 4181.2,
+        "mean_radius_m": 117.1,
+        "min_radius_m": 74.9,
+        "direction": "left",
+        "angle_deg": 147.5
+      },
+      {
+        "type": "straight",
+        "length_m": 919.6,
+        "start_m": 4186.2,
+        "end_m": 5105.7
+      },
+      {
+        "type": "turn",
+        "length_m": 269.6,
+        "start_m": 5110.7,
+        "end_m": 5380.4,
+        "mean_radius_m": 112.8,
+        "min_radius_m": 80.0,
+        "direction": "right",
+        "angle_deg": 142.3
+      },
+      {
+        "type": "straight",
+        "length_m": 399.8,
+        "start_m": 5385.4,
+        "end_m": 5785.2
+      }
+    ]
+  },
+  "MoscowRaceway": {
+    "total_length_m": 4058.3,
+    "num_turns": 11,
+    "longest_straight_m": 965.8,
+    "tightest_turn_radius_m": 29.5,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 320.3,
+        "start_m": 0.0,
+        "end_m": 320.3
+      },
+      {
+        "type": "turn",
+        "length_m": 89.8,
+        "start_m": 325.3,
+        "end_m": 415.1,
+        "mean_radius_m": 79.6,
+        "min_radius_m": 57.4,
+        "direction": "left",
+        "angle_deg": 69.7
+      },
+      {
+        "type": "straight",
+        "length_m": 100.1,
+        "start_m": 420.1,
+        "end_m": 520.2
+      },
+      {
+        "type": "turn",
+        "length_m": 134.6,
+        "start_m": 525.2,
+        "end_m": 659.9,
+        "mean_radius_m": 66.6,
+        "min_radius_m": 39.8,
+        "direction": "left",
+        "angle_deg": 121.6
+      },
+      {
+        "type": "straight",
+        "length_m": 105.1,
+        "start_m": 664.9,
+        "end_m": 770.0
+      },
+      {
+        "type": "turn",
+        "length_m": 65.0,
+        "start_m": 775.0,
+        "end_m": 840.0,
+        "mean_radius_m": 152.2,
+        "min_radius_m": 133.2,
+        "direction": "right",
+        "angle_deg": 28.3
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 845.0,
+        "end_m": 880.0
+      },
+      {
+        "type": "turn",
+        "length_m": 179.8,
+        "start_m": 885.0,
+        "end_m": 1064.8,
+        "mean_radius_m": 60.4,
+        "min_radius_m": 42.0,
+        "direction": "right",
+        "angle_deg": 185.8
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 1069.8,
+        "end_m": 1104.8
+      },
+      {
+        "type": "turn",
+        "length_m": 244.5,
+        "start_m": 1109.7,
+        "end_m": 1354.2,
+        "mean_radius_m": 75.3,
+        "min_radius_m": 36.0,
+        "direction": "left",
+        "angle_deg": 186.4
+      },
+      {
+        "type": "straight",
+        "length_m": 125.0,
+        "start_m": 1359.2,
+        "end_m": 1484.3
+      },
+      {
+        "type": "turn",
+        "length_m": 74.9,
+        "start_m": 1489.3,
+        "end_m": 1564.1,
+        "mean_radius_m": 97.7,
+        "min_radius_m": 84.9,
+        "direction": "right",
+        "angle_deg": 48.3
+      },
+      {
+        "type": "straight",
+        "length_m": 220.1,
+        "start_m": 1569.2,
+        "end_m": 1789.3
+      },
+      {
+        "type": "turn",
+        "length_m": 239.3,
+        "start_m": 1794.3,
+        "end_m": 2033.6,
+        "mean_radius_m": 69.7,
+        "min_radius_m": 40.3,
+        "direction": "left",
+        "angle_deg": 227.9
+      },
+      {
+        "type": "straight",
+        "length_m": 65.0,
+        "start_m": 2038.6,
+        "end_m": 2103.6
+      },
+      {
+        "type": "turn",
+        "length_m": 244.8,
+        "start_m": 2108.7,
+        "end_m": 2353.4,
+        "mean_radius_m": 82.4,
+        "min_radius_m": 46.0,
+        "direction": "left",
+        "angle_deg": 177.2
+      },
+      {
+        "type": "straight",
+        "length_m": 40.0,
+        "start_m": 2358.4,
+        "end_m": 2398.5
+      },
+      {
+        "type": "turn",
+        "length_m": 104.7,
+        "start_m": 2403.5,
+        "end_m": 2508.2,
+        "mean_radius_m": 44.3,
+        "min_radius_m": 29.5,
+        "direction": "left",
+        "angle_deg": 143.9
+      },
+      {
+        "type": "straight",
+        "length_m": 115.1,
+        "start_m": 2513.1,
+        "end_m": 2628.2
+      },
+      {
+        "type": "turn",
+        "length_m": 274.4,
+        "start_m": 2633.2,
+        "end_m": 2907.7,
+        "mean_radius_m": 62.7,
+        "min_radius_m": 35.7,
+        "direction": "left",
+        "angle_deg": 258.0
+      },
+      {
+        "type": "straight",
+        "length_m": 965.8,
+        "start_m": 2912.7,
+        "end_m": 3878.5
+      },
+      {
+        "type": "turn",
+        "length_m": 84.7,
+        "start_m": 3883.5,
+        "end_m": 3968.2,
+        "mean_radius_m": 43.6,
+        "min_radius_m": 35.5,
+        "direction": "left",
+        "angle_deg": 117.4
+      },
+      {
+        "type": "straight",
+        "length_m": 85.1,
+        "start_m": 3973.2,
+        "end_m": 4058.3
+      }
+    ]
+  },
+  "Norisring": {
+    "total_length_m": 2290.8,
+    "num_turns": 4,
+    "longest_straight_m": 554.6,
+    "tightest_turn_radius_m": 22.8,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 439.6,
+        "start_m": 0.0,
+        "end_m": 439.6
+      },
+      {
+        "type": "turn",
+        "length_m": 109.2,
+        "start_m": 444.6,
+        "end_m": 553.8,
+        "mean_radius_m": 36.1,
+        "min_radius_m": 22.8,
+        "direction": "left",
+        "angle_deg": 182.3
+      },
+      {
+        "type": "straight",
+        "length_m": 319.8,
+        "start_m": 558.8,
+        "end_m": 878.7
+      },
+      {
+        "type": "turn",
+        "length_m": 163.7,
+        "start_m": 883.6,
+        "end_m": 1047.3,
+        "mean_radius_m": 55.1,
+        "min_radius_m": 43.7,
+        "direction": "right",
+        "angle_deg": 0.2
+      },
+      {
+        "type": "straight",
+        "length_m": 554.6,
+        "start_m": 1052.3,
+        "end_m": 1607.0
+      },
+      {
+        "type": "turn",
+        "length_m": 89.2,
+        "start_m": 1612.0,
+        "end_m": 1701.2,
+        "mean_radius_m": 34.7,
+        "min_radius_m": 27.2,
+        "direction": "left",
+        "angle_deg": 154.7
+      },
+      {
+        "type": "straight",
+        "length_m": 149.9,
+        "start_m": 1706.2,
+        "end_m": 1856.1
+      },
+      {
+        "type": "turn",
+        "length_m": 74.9,
+        "start_m": 1861.0,
+        "end_m": 1935.9,
+        "mean_radius_m": 137.5,
+        "min_radius_m": 114.1,
+        "direction": "left",
+        "angle_deg": 36.8
+      },
+      {
+        "type": "straight",
+        "length_m": 349.8,
+        "start_m": 1940.9,
+        "end_m": 2290.8
+      }
+    ]
+  },
+  "Nuerburgring": {
+    "total_length_m": 5139.1,
+    "num_turns": 13,
+    "longest_straight_m": 455.2,
+    "tightest_turn_radius_m": 29.8,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 345.1,
+        "start_m": 0.0,
+        "end_m": 345.1
+      },
+      {
+        "type": "turn",
+        "length_m": 104.8,
+        "start_m": 350.1,
+        "end_m": 454.8,
+        "mean_radius_m": 43.9,
+        "min_radius_m": 29.8,
+        "direction": "right",
+        "angle_deg": 138.8
+      },
+      {
+        "type": "straight",
+        "length_m": 59.9,
+        "start_m": 459.8,
+        "end_m": 519.8
+      },
+      {
+        "type": "turn",
+        "length_m": 155.0,
+        "start_m": 524.8,
+        "end_m": 679.7,
+        "mean_radius_m": 75.7,
+        "min_radius_m": 58.1,
+        "direction": "left",
+        "angle_deg": 129.6
+      },
+      {
+        "type": "straight",
+        "length_m": 80.0,
+        "start_m": 684.8,
+        "end_m": 764.8
+      },
+      {
+        "type": "turn",
+        "length_m": 239.7,
+        "start_m": 769.8,
+        "end_m": 1009.5,
+        "mean_radius_m": 56.7,
+        "min_radius_m": 33.0,
+        "direction": "left",
+        "angle_deg": 272.2
+      },
+      {
+        "type": "straight",
+        "length_m": 380.2,
+        "start_m": 1014.5,
+        "end_m": 1394.6
+      },
+      {
+        "type": "turn",
+        "length_m": 114.9,
+        "start_m": 1399.7,
+        "end_m": 1514.5,
+        "mean_radius_m": 93.1,
+        "min_radius_m": 68.7,
+        "direction": "left",
+        "angle_deg": 79.4
+      },
+      {
+        "type": "straight",
+        "length_m": 40.1,
+        "start_m": 1519.5,
+        "end_m": 1559.6
+      },
+      {
+        "type": "turn",
+        "length_m": 124.7,
+        "start_m": 1564.6,
+        "end_m": 1689.3,
+        "mean_radius_m": 62.1,
+        "min_radius_m": 41.0,
+        "direction": "right",
+        "angle_deg": 125.1
+      },
+      {
+        "type": "straight",
+        "length_m": 455.2,
+        "start_m": 1694.3,
+        "end_m": 2149.5
+      },
+      {
+        "type": "turn",
+        "length_m": 174.5,
+        "start_m": 2154.5,
+        "end_m": 2329.0,
+        "mean_radius_m": 53.8,
+        "min_radius_m": 38.1,
+        "direction": "right",
+        "angle_deg": 197.0
+      },
+      {
+        "type": "straight",
+        "length_m": 230.1,
+        "start_m": 2334.0,
+        "end_m": 2564.1
+      },
+      {
+        "type": "turn",
+        "length_m": 110.0,
+        "start_m": 2569.1,
+        "end_m": 2679.1,
+        "mean_radius_m": 125.4,
+        "min_radius_m": 96.5,
+        "direction": "left",
+        "angle_deg": 57.0
+      },
+      {
+        "type": "straight",
+        "length_m": 40.0,
+        "start_m": 2684.1,
+        "end_m": 2724.1
+      },
+      {
+        "type": "turn",
+        "length_m": 55.0,
+        "start_m": 2729.1,
+        "end_m": 2784.1,
+        "mean_radius_m": 151.2,
+        "min_radius_m": 127.8,
+        "direction": "right",
+        "angle_deg": 26.1
+      },
+      {
+        "type": "straight",
+        "length_m": 350.1,
+        "start_m": 2789.1,
+        "end_m": 3139.3
+      },
+      {
+        "type": "turn",
+        "length_m": 94.9,
+        "start_m": 3144.3,
+        "end_m": 3239.2,
+        "mean_radius_m": 72.2,
+        "min_radius_m": 51.5,
+        "direction": "left",
+        "angle_deg": 85.7
+      },
+      {
+        "type": "straight",
+        "length_m": 80.0,
+        "start_m": 3244.2,
+        "end_m": 3324.2
+      },
+      {
+        "type": "turn",
+        "length_m": 139.9,
+        "start_m": 3329.2,
+        "end_m": 3469.0,
+        "mean_radius_m": 82.9,
+        "min_radius_m": 60.1,
+        "direction": "right",
+        "angle_deg": 106.2
+      },
+      {
+        "type": "straight",
+        "length_m": 335.2,
+        "start_m": 3474.1,
+        "end_m": 3809.2
+      },
+      {
+        "type": "turn",
+        "length_m": 54.9,
+        "start_m": 3814.2,
+        "end_m": 3869.1,
+        "mean_radius_m": 160.6,
+        "min_radius_m": 146.1,
+        "direction": "right",
+        "angle_deg": 24.3
+      },
+      {
+        "type": "straight",
+        "length_m": 405.2,
+        "start_m": 3874.1,
+        "end_m": 4279.3
+      },
+      {
+        "type": "turn",
+        "length_m": 139.9,
+        "start_m": 4284.3,
+        "end_m": 4424.2,
+        "mean_radius_m": 102.6,
+        "min_radius_m": 70.9,
+        "direction": "left",
+        "angle_deg": 107.3
+      },
+      {
+        "type": "straight",
+        "length_m": 105.0,
+        "start_m": 4429.1,
+        "end_m": 4534.1
+      },
+      {
+        "type": "turn",
+        "length_m": 159.8,
+        "start_m": 4539.1,
+        "end_m": 4698.9,
+        "mean_radius_m": 66.2,
+        "min_radius_m": 45.4,
+        "direction": "right",
+        "angle_deg": 146.6
+      },
+      {
+        "type": "straight",
+        "length_m": 435.2,
+        "start_m": 4703.9,
+        "end_m": 5139.1
+      }
+    ]
+  },
+  "Oschersleben": {
+    "total_length_m": 3687.3,
+    "num_turns": 7,
+    "longest_straight_m": 500.0,
+    "tightest_turn_radius_m": 39.4,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 344.9,
+        "start_m": 0.0,
+        "end_m": 344.9
+      },
+      {
+        "type": "turn",
+        "length_m": 309.5,
+        "start_m": 349.9,
+        "end_m": 659.4,
+        "mean_radius_m": 69.1,
+        "min_radius_m": 51.9,
+        "direction": "left",
+        "angle_deg": 275.8
+      },
+      {
+        "type": "straight",
+        "length_m": 230.1,
+        "start_m": 664.4,
+        "end_m": 894.5
+      },
+      {
+        "type": "turn",
+        "length_m": 174.6,
+        "start_m": 899.5,
+        "end_m": 1074.1,
+        "mean_radius_m": 59.9,
+        "min_radius_m": 45.5,
+        "direction": "left",
+        "angle_deg": 177.0
+      },
+      {
+        "type": "straight",
+        "length_m": 275.0,
+        "start_m": 1079.1,
+        "end_m": 1354.1
+      },
+      {
+        "type": "turn",
+        "length_m": 479.3,
+        "start_m": 1359.1,
+        "end_m": 1838.5,
+        "mean_radius_m": 88.9,
+        "min_radius_m": 49.0,
+        "direction": "left",
+        "angle_deg": 332.4
+      },
+      {
+        "type": "straight",
+        "length_m": 100.0,
+        "start_m": 1843.5,
+        "end_m": 1943.5
+      },
+      {
+        "type": "turn",
+        "length_m": 244.5,
+        "start_m": 1948.5,
+        "end_m": 2193.0,
+        "mean_radius_m": 109.5,
+        "min_radius_m": 69.5,
+        "direction": "right",
+        "angle_deg": 159.1
+      },
+      {
+        "type": "straight",
+        "length_m": 500.0,
+        "start_m": 2198.0,
+        "end_m": 2698.0
+      },
+      {
+        "type": "turn",
+        "length_m": 184.8,
+        "start_m": 2703.0,
+        "end_m": 2887.8,
+        "mean_radius_m": 94.4,
+        "min_radius_m": 70.1,
+        "direction": "right",
+        "angle_deg": 120.3
+      },
+      {
+        "type": "straight",
+        "length_m": 170.0,
+        "start_m": 2892.8,
+        "end_m": 3062.8
+      },
+      {
+        "type": "turn",
+        "length_m": 79.9,
+        "start_m": 3067.8,
+        "end_m": 3147.6,
+        "mean_radius_m": 83.3,
+        "min_radius_m": 66.5,
+        "direction": "right",
+        "angle_deg": 64.1
+      },
+      {
+        "type": "straight",
+        "length_m": 105.0,
+        "start_m": 3152.6,
+        "end_m": 3257.6
+      },
+      {
+        "type": "turn",
+        "length_m": 124.6,
+        "start_m": 3262.6,
+        "end_m": 3387.3,
+        "mean_radius_m": 61.4,
+        "min_radius_m": 39.4,
+        "direction": "right",
+        "angle_deg": 125.4
+      },
+      {
+        "type": "straight",
+        "length_m": 295.0,
+        "start_m": 3392.3,
+        "end_m": 3687.3
+      }
+    ]
+  },
+  "Sakhir": {
+    "total_length_m": 5400.7,
+    "num_turns": 10,
+    "longest_straight_m": 690.1,
+    "tightest_turn_radius_m": 28.4,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 690.1,
+        "start_m": 0.0,
+        "end_m": 690.1
+      },
+      {
+        "type": "turn",
+        "length_m": 184.5,
+        "start_m": 695.1,
+        "end_m": 879.5,
+        "mean_radius_m": 54.6,
+        "min_radius_m": 31.2,
+        "direction": "right",
+        "angle_deg": 194.2
+      },
+      {
+        "type": "straight",
+        "length_m": 40.0,
+        "start_m": 884.5,
+        "end_m": 924.5
+      },
+      {
+        "type": "turn",
+        "length_m": 54.9,
+        "start_m": 929.5,
+        "end_m": 984.5,
+        "mean_radius_m": 159.7,
+        "min_radius_m": 144.2,
+        "direction": "right",
+        "angle_deg": 28.1
+      },
+      {
+        "type": "straight",
+        "length_m": 495.0,
+        "start_m": 989.5,
+        "end_m": 1484.5
+      },
+      {
+        "type": "turn",
+        "length_m": 129.4,
+        "start_m": 1489.5,
+        "end_m": 1619.0,
+        "mean_radius_m": 58.8,
+        "min_radius_m": 32.7,
+        "direction": "right",
+        "angle_deg": 129.5
+      },
+      {
+        "type": "straight",
+        "length_m": 224.9,
+        "start_m": 1624.0,
+        "end_m": 1848.9
+      },
+      {
+        "type": "turn",
+        "length_m": 209.4,
+        "start_m": 1853.9,
+        "end_m": 2063.3,
+        "mean_radius_m": 102.7,
+        "min_radius_m": 60.1,
+        "direction": "right",
+        "angle_deg": 131.9
+      },
+      {
+        "type": "straight",
+        "length_m": 140.0,
+        "start_m": 2068.3,
+        "end_m": 2208.4
+      },
+      {
+        "type": "turn",
+        "length_m": 114.2,
+        "start_m": 2213.4,
+        "end_m": 2327.6,
+        "mean_radius_m": 45.2,
+        "min_radius_m": 28.4,
+        "direction": "right",
+        "angle_deg": 151.6
+      },
+      {
+        "type": "straight",
+        "length_m": 255.0,
+        "start_m": 2332.6,
+        "end_m": 2587.6
+      },
+      {
+        "type": "turn",
+        "length_m": 184.5,
+        "start_m": 2592.6,
+        "end_m": 2777.1,
+        "mean_radius_m": 61.5,
+        "min_radius_m": 33.0,
+        "direction": "left",
+        "angle_deg": 178.7
+      },
+      {
+        "type": "straight",
+        "length_m": 620.1,
+        "start_m": 2782.1,
+        "end_m": 3402.2
+      },
+      {
+        "type": "turn",
+        "length_m": 239.5,
+        "start_m": 3407.1,
+        "end_m": 3646.6,
+        "mean_radius_m": 91.4,
+        "min_radius_m": 45.6,
+        "direction": "left",
+        "angle_deg": 151.7
+      },
+      {
+        "type": "straight",
+        "length_m": 85.0,
+        "start_m": 3651.6,
+        "end_m": 3736.6
+      },
+      {
+        "type": "turn",
+        "length_m": 184.9,
+        "start_m": 3741.6,
+        "end_m": 3926.5,
+        "mean_radius_m": 133.2,
+        "min_radius_m": 105.3,
+        "direction": "right",
+        "angle_deg": 85.4
+      },
+      {
+        "type": "straight",
+        "length_m": 90.0,
+        "start_m": 3931.4,
+        "end_m": 4021.4
+      },
+      {
+        "type": "turn",
+        "length_m": 164.6,
+        "start_m": 4026.4,
+        "end_m": 4191.1,
+        "mean_radius_m": 81.0,
+        "min_radius_m": 52.2,
+        "direction": "right",
+        "angle_deg": 123.8
+      },
+      {
+        "type": "straight",
+        "length_m": 685.1,
+        "start_m": 4196.0,
+        "end_m": 4881.1
+      },
+      {
+        "type": "turn",
+        "length_m": 154.6,
+        "start_m": 4886.1,
+        "end_m": 5040.7,
+        "mean_radius_m": 76.6,
+        "min_radius_m": 42.4,
+        "direction": "right",
+        "angle_deg": 120.1
+      },
+      {
+        "type": "straight",
+        "length_m": 355.0,
+        "start_m": 5045.7,
+        "end_m": 5400.7
+      }
+    ]
+  },
+  "SaoPaulo": {
+    "total_length_m": 4299.6,
+    "num_turns": 10,
+    "longest_straight_m": 619.7,
+    "tightest_turn_radius_m": 27.1,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 279.9,
+        "start_m": 0.0,
+        "end_m": 279.9
+      },
+      {
+        "type": "turn",
+        "length_m": 449.1,
+        "start_m": 284.9,
+        "end_m": 734.0,
+        "mean_radius_m": 96.1,
+        "min_radius_m": 40.4,
+        "direction": "left",
+        "angle_deg": 278.3
+      },
+      {
+        "type": "straight",
+        "length_m": 619.7,
+        "start_m": 739.0,
+        "end_m": 1358.7
+      },
+      {
+        "type": "turn",
+        "length_m": 109.8,
+        "start_m": 1363.7,
+        "end_m": 1473.5,
+        "mean_radius_m": 74.3,
+        "min_radius_m": 50.6,
+        "direction": "left",
+        "angle_deg": 93.9
+      },
+      {
+        "type": "straight",
+        "length_m": 49.9,
+        "start_m": 1478.5,
+        "end_m": 1528.4
+      },
+      {
+        "type": "turn",
+        "length_m": 129.8,
+        "start_m": 1533.4,
+        "end_m": 1663.2,
+        "mean_radius_m": 152.5,
+        "min_radius_m": 122.6,
+        "direction": "left",
+        "angle_deg": 53.6
+      },
+      {
+        "type": "straight",
+        "length_m": 319.8,
+        "start_m": 1668.2,
+        "end_m": 1988.1
+      },
+      {
+        "type": "turn",
+        "length_m": 214.7,
+        "start_m": 1993.0,
+        "end_m": 2207.7,
+        "mean_radius_m": 102.9,
+        "min_radius_m": 81.0,
+        "direction": "right",
+        "angle_deg": 124.1
+      },
+      {
+        "type": "straight",
+        "length_m": 64.9,
+        "start_m": 2212.7,
+        "end_m": 2277.7
+      },
+      {
+        "type": "turn",
+        "length_m": 279.1,
+        "start_m": 2282.7,
+        "end_m": 2561.8,
+        "mean_radius_m": 57.4,
+        "min_radius_m": 34.9,
+        "direction": "right",
+        "angle_deg": 304.0
+      },
+      {
+        "type": "straight",
+        "length_m": 55.0,
+        "start_m": 2566.8,
+        "end_m": 2621.8
+      },
+      {
+        "type": "turn",
+        "length_m": 194.3,
+        "start_m": 2626.7,
+        "end_m": 2821.1,
+        "mean_radius_m": 62.2,
+        "min_radius_m": 27.1,
+        "direction": "right",
+        "angle_deg": 174.3
+      },
+      {
+        "type": "straight",
+        "length_m": 50.0,
+        "start_m": 2826.0,
+        "end_m": 2876.1
+      },
+      {
+        "type": "turn",
+        "length_m": 184.6,
+        "start_m": 2881.1,
+        "end_m": 3065.7,
+        "mean_radius_m": 112.1,
+        "min_radius_m": 89.3,
+        "direction": "left",
+        "angle_deg": 100.6
+      },
+      {
+        "type": "straight",
+        "length_m": 134.9,
+        "start_m": 3070.7,
+        "end_m": 3205.7
+      },
+      {
+        "type": "turn",
+        "length_m": 99.7,
+        "start_m": 3210.7,
+        "end_m": 3310.3,
+        "mean_radius_m": 62.7,
+        "min_radius_m": 44.0,
+        "direction": "left",
+        "angle_deg": 101.3
+      },
+      {
+        "type": "straight",
+        "length_m": 39.9,
+        "start_m": 3315.4,
+        "end_m": 3355.3
+      },
+      {
+        "type": "turn",
+        "length_m": 54.9,
+        "start_m": 3360.3,
+        "end_m": 3415.2,
+        "mean_radius_m": 150.9,
+        "min_radius_m": 133.2,
+        "direction": "left",
+        "angle_deg": 30.8
+      },
+      {
+        "type": "straight",
+        "length_m": 209.8,
+        "start_m": 3420.2,
+        "end_m": 3630.0
+      },
+      {
+        "type": "turn",
+        "length_m": 70.0,
+        "start_m": 3635.0,
+        "end_m": 3705.0,
+        "mean_radius_m": 165.1,
+        "min_radius_m": 155.4,
+        "direction": "left",
+        "angle_deg": 24.4
+      },
+      {
+        "type": "straight",
+        "length_m": 589.6,
+        "start_m": 3710.0,
+        "end_m": 4299.6
+      }
+    ]
+  },
+  "Sepang": {
+    "total_length_m": 5532.4,
+    "num_turns": 11,
+    "longest_straight_m": 790.2,
+    "tightest_turn_radius_m": 29.2,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 585.2,
+        "start_m": 0.0,
+        "end_m": 585.2
+      },
+      {
+        "type": "turn",
+        "length_m": 359.2,
+        "start_m": 590.2,
+        "end_m": 949.4,
+        "mean_radius_m": 58.8,
+        "min_radius_m": 29.8,
+        "direction": "right",
+        "angle_deg": 374.8
+      },
+      {
+        "type": "straight",
+        "length_m": 75.0,
+        "start_m": 954.4,
+        "end_m": 1029.4
+      },
+      {
+        "type": "turn",
+        "length_m": 120.0,
+        "start_m": 1034.4,
+        "end_m": 1154.4,
+        "mean_radius_m": 161.7,
+        "min_radius_m": 148.5,
+        "direction": "right",
+        "angle_deg": 42.6
+      },
+      {
+        "type": "straight",
+        "length_m": 380.1,
+        "start_m": 1159.4,
+        "end_m": 1539.4
+      },
+      {
+        "type": "turn",
+        "length_m": 99.7,
+        "start_m": 1544.4,
+        "end_m": 1644.1,
+        "mean_radius_m": 57.0,
+        "min_radius_m": 39.2,
+        "direction": "right",
+        "angle_deg": 106.4
+      },
+      {
+        "type": "straight",
+        "length_m": 185.0,
+        "start_m": 1649.1,
+        "end_m": 1834.2
+      },
+      {
+        "type": "turn",
+        "length_m": 244.8,
+        "start_m": 1839.2,
+        "end_m": 2084.0,
+        "mean_radius_m": 125.1,
+        "min_radius_m": 106.7,
+        "direction": "left",
+        "angle_deg": 118.0
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 2089.0,
+        "end_m": 2124.0
+      },
+      {
+        "type": "turn",
+        "length_m": 149.8,
+        "start_m": 2129.0,
+        "end_m": 2278.8,
+        "mean_radius_m": 109.0,
+        "min_radius_m": 80.4,
+        "direction": "right",
+        "angle_deg": 83.8
+      },
+      {
+        "type": "straight",
+        "length_m": 255.1,
+        "start_m": 2283.8,
+        "end_m": 2538.9
+      },
+      {
+        "type": "turn",
+        "length_m": 184.6,
+        "start_m": 2543.9,
+        "end_m": 2728.5,
+        "mean_radius_m": 83.9,
+        "min_radius_m": 59.9,
+        "direction": "right",
+        "angle_deg": 129.9
+      },
+      {
+        "type": "straight",
+        "length_m": 385.1,
+        "start_m": 2733.5,
+        "end_m": 3118.6
+      },
+      {
+        "type": "turn",
+        "length_m": 239.6,
+        "start_m": 3123.6,
+        "end_m": 3363.2,
+        "mean_radius_m": 67.6,
+        "min_radius_m": 29.2,
+        "direction": "left",
+        "angle_deg": 202.4
+      },
+      {
+        "type": "straight",
+        "length_m": 100.0,
+        "start_m": 3368.1,
+        "end_m": 3468.1
+      },
+      {
+        "type": "turn",
+        "length_m": 109.7,
+        "start_m": 3473.1,
+        "end_m": 3582.9,
+        "mean_radius_m": 66.8,
+        "min_radius_m": 45.1,
+        "direction": "right",
+        "angle_deg": 98.6
+      },
+      {
+        "type": "straight",
+        "length_m": 225.1,
+        "start_m": 3587.9,
+        "end_m": 3812.9
+      },
+      {
+        "type": "turn",
+        "length_m": 99.8,
+        "start_m": 3818.0,
+        "end_m": 3917.7,
+        "mean_radius_m": 95.4,
+        "min_radius_m": 66.3,
+        "direction": "left",
+        "angle_deg": 70.3
+      },
+      {
+        "type": "straight",
+        "length_m": 55.0,
+        "start_m": 3922.7,
+        "end_m": 3977.8
+      },
+      {
+        "type": "turn",
+        "length_m": 304.6,
+        "start_m": 3982.8,
+        "end_m": 4287.4,
+        "mean_radius_m": 92.6,
+        "min_radius_m": 41.1,
+        "direction": "right",
+        "angle_deg": 193.6
+      },
+      {
+        "type": "straight",
+        "length_m": 790.2,
+        "start_m": 4292.4,
+        "end_m": 5082.6
+      },
+      {
+        "type": "turn",
+        "length_m": 149.6,
+        "start_m": 5087.6,
+        "end_m": 5237.3,
+        "mean_radius_m": 52.4,
+        "min_radius_m": 34.1,
+        "direction": "left",
+        "angle_deg": 174.5
+      },
+      {
+        "type": "straight",
+        "length_m": 290.1,
+        "start_m": 5242.3,
+        "end_m": 5532.4
+      }
+    ]
+  },
+  "Shanghai": {
+    "total_length_m": 5440.2,
+    "num_turns": 8,
+    "longest_straight_m": 1184.9,
+    "tightest_turn_radius_m": 25.8,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 495.0,
+        "start_m": 0.0,
+        "end_m": 495.0
+      },
+      {
+        "type": "turn",
+        "length_m": 578.9,
+        "start_m": 500.0,
+        "end_m": 1078.9,
+        "mean_radius_m": 65.4,
+        "min_radius_m": 30.4,
+        "direction": "right",
+        "angle_deg": 549.5
+      },
+      {
+        "type": "straight",
+        "length_m": 245.0,
+        "start_m": 1083.9,
+        "end_m": 1328.9
+      },
+      {
+        "type": "turn",
+        "length_m": 29.9,
+        "start_m": 1333.9,
+        "end_m": 1363.8,
+        "mean_radius_m": 187.7,
+        "min_radius_m": 181.9,
+        "direction": "right",
+        "angle_deg": 16.7
+      },
+      {
+        "type": "straight",
+        "length_m": 170.0,
+        "start_m": 1368.8,
+        "end_m": 1538.9
+      },
+      {
+        "type": "turn",
+        "length_m": 114.6,
+        "start_m": 1543.9,
+        "end_m": 1658.5,
+        "mean_radius_m": 45.1,
+        "min_radius_m": 28.6,
+        "direction": "right",
+        "angle_deg": 147.3
+      },
+      {
+        "type": "straight",
+        "length_m": 255.0,
+        "start_m": 1663.5,
+        "end_m": 1918.4
+      },
+      {
+        "type": "turn",
+        "length_m": 259.7,
+        "start_m": 1923.4,
+        "end_m": 2183.1,
+        "mean_radius_m": 132.8,
+        "min_radius_m": 116.4,
+        "direction": "left",
+        "angle_deg": 119.5
+      },
+      {
+        "type": "straight",
+        "length_m": 75.0,
+        "start_m": 2188.1,
+        "end_m": 2263.1
+      },
+      {
+        "type": "turn",
+        "length_m": 444.3,
+        "start_m": 2268.1,
+        "end_m": 2712.4,
+        "mean_radius_m": 82.6,
+        "min_radius_m": 35.6,
+        "direction": "right",
+        "angle_deg": 312.4
+      },
+      {
+        "type": "straight",
+        "length_m": 385.0,
+        "start_m": 2717.4,
+        "end_m": 3102.4
+      },
+      {
+        "type": "turn",
+        "length_m": 459.2,
+        "start_m": 3107.4,
+        "end_m": 3566.6,
+        "mean_radius_m": 72.3,
+        "min_radius_m": 36.7,
+        "direction": "left",
+        "angle_deg": 394.9
+      },
+      {
+        "type": "straight",
+        "length_m": 1184.9,
+        "start_m": 3571.6,
+        "end_m": 4756.4
+      },
+      {
+        "type": "turn",
+        "length_m": 154.1,
+        "start_m": 4761.4,
+        "end_m": 4915.5,
+        "mean_radius_m": 49.1,
+        "min_radius_m": 25.8,
+        "direction": "right",
+        "angle_deg": 173.5
+      },
+      {
+        "type": "straight",
+        "length_m": 215.1,
+        "start_m": 4920.5,
+        "end_m": 5135.6
+      },
+      {
+        "type": "turn",
+        "length_m": 74.7,
+        "start_m": 5140.6,
+        "end_m": 5215.3,
+        "mean_radius_m": 62.3,
+        "min_radius_m": 55.1,
+        "direction": "left",
+        "angle_deg": 67.8
+      },
+      {
+        "type": "straight",
+        "length_m": 219.9,
+        "start_m": 5220.3,
+        "end_m": 5440.2
+      }
+    ]
+  },
+  "Silverstone": {
+    "total_length_m": 5881.8,
+    "num_turns": 15,
+    "longest_straight_m": 740.0,
+    "tightest_turn_radius_m": 31.1,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 355.0,
+        "start_m": 0.0,
+        "end_m": 355.0
+      },
+      {
+        "type": "turn",
+        "length_m": 79.8,
+        "start_m": 360.0,
+        "end_m": 439.9,
+        "mean_radius_m": 102.8,
+        "min_radius_m": 76.3,
+        "direction": "right",
+        "angle_deg": 48.8
+      },
+      {
+        "type": "straight",
+        "length_m": 150.0,
+        "start_m": 444.8,
+        "end_m": 594.8
+      },
+      {
+        "type": "turn",
+        "length_m": 75.0,
+        "start_m": 599.8,
+        "end_m": 674.8,
+        "mean_radius_m": 158.8,
+        "min_radius_m": 142.7,
+        "direction": "left",
+        "angle_deg": 27.9
+      },
+      {
+        "type": "straight",
+        "length_m": 160.0,
+        "start_m": 679.8,
+        "end_m": 839.7
+      },
+      {
+        "type": "turn",
+        "length_m": 104.8,
+        "start_m": 844.7,
+        "end_m": 949.6,
+        "mean_radius_m": 57.3,
+        "min_radius_m": 37.8,
+        "direction": "right",
+        "angle_deg": 113.0
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 954.6,
+        "end_m": 989.6
+      },
+      {
+        "type": "turn",
+        "length_m": 119.7,
+        "start_m": 994.6,
+        "end_m": 1114.2,
+        "mean_radius_m": 50.0,
+        "min_radius_m": 31.1,
+        "direction": "left",
+        "angle_deg": 142.7
+      },
+      {
+        "type": "straight",
+        "length_m": 80.0,
+        "start_m": 1119.2,
+        "end_m": 1199.2
+      },
+      {
+        "type": "turn",
+        "length_m": 79.9,
+        "start_m": 1204.2,
+        "end_m": 1284.1,
+        "mean_radius_m": 98.4,
+        "min_radius_m": 84.6,
+        "direction": "left",
+        "angle_deg": 51.4
+      },
+      {
+        "type": "straight",
+        "length_m": 595.0,
+        "start_m": 1289.1,
+        "end_m": 1884.2
+      },
+      {
+        "type": "turn",
+        "length_m": 414.4,
+        "start_m": 1889.2,
+        "end_m": 2303.5,
+        "mean_radius_m": 74.8,
+        "min_radius_m": 50.1,
+        "direction": "left",
+        "angle_deg": 325.9
+      },
+      {
+        "type": "straight",
+        "length_m": 204.9,
+        "start_m": 2308.5,
+        "end_m": 2513.5
+      },
+      {
+        "type": "turn",
+        "length_m": 64.9,
+        "start_m": 2518.5,
+        "end_m": 2583.4,
+        "mean_radius_m": 167.8,
+        "min_radius_m": 132.3,
+        "direction": "right",
+        "angle_deg": 22.9
+      },
+      {
+        "type": "straight",
+        "length_m": 430.0,
+        "start_m": 2588.4,
+        "end_m": 3018.4
+      },
+      {
+        "type": "turn",
+        "length_m": 144.8,
+        "start_m": 3023.4,
+        "end_m": 3168.2,
+        "mean_radius_m": 128.3,
+        "min_radius_m": 94.0,
+        "direction": "right",
+        "angle_deg": 71.7
+      },
+      {
+        "type": "straight",
+        "length_m": 430.0,
+        "start_m": 3173.2,
+        "end_m": 3603.2
+      },
+      {
+        "type": "turn",
+        "length_m": 35.0,
+        "start_m": 3608.2,
+        "end_m": 3643.2,
+        "mean_radius_m": 187.8,
+        "min_radius_m": 183.2,
+        "direction": "left",
+        "angle_deg": 11.4
+      },
+      {
+        "type": "straight",
+        "length_m": 34.9,
+        "start_m": 3648.2,
+        "end_m": 3683.1
+      },
+      {
+        "type": "turn",
+        "length_m": 70.0,
+        "start_m": 3688.1,
+        "end_m": 3758.1,
+        "mean_radius_m": 104.5,
+        "min_radius_m": 79.0,
+        "direction": "right",
+        "angle_deg": 53.1
+      },
+      {
+        "type": "straight",
+        "length_m": 69.9,
+        "start_m": 3763.1,
+        "end_m": 3833.0
+      },
+      {
+        "type": "turn",
+        "length_m": 259.9,
+        "start_m": 3838.0,
+        "end_m": 4097.9,
+        "mean_radius_m": 111.1,
+        "min_radius_m": 71.8,
+        "direction": "left",
+        "angle_deg": 140.7
+      },
+      {
+        "type": "straight",
+        "length_m": 54.9,
+        "start_m": 4102.9,
+        "end_m": 4157.8
+      },
+      {
+        "type": "turn",
+        "length_m": 54.9,
+        "start_m": 4162.8,
+        "end_m": 4217.6,
+        "mean_radius_m": 154.1,
+        "min_radius_m": 131.2,
+        "direction": "left",
+        "angle_deg": 27.2
+      },
+      {
+        "type": "straight",
+        "length_m": 740.0,
+        "start_m": 4222.7,
+        "end_m": 4962.7
+      },
+      {
+        "type": "turn",
+        "length_m": 184.7,
+        "start_m": 4967.7,
+        "end_m": 5152.4,
+        "mean_radius_m": 99.0,
+        "min_radius_m": 83.7,
+        "direction": "right",
+        "angle_deg": 116.2
+      },
+      {
+        "type": "straight",
+        "length_m": 315.0,
+        "start_m": 5157.4,
+        "end_m": 5472.3
+      },
+      {
+        "type": "turn",
+        "length_m": 174.6,
+        "start_m": 5477.3,
+        "end_m": 5651.9,
+        "mean_radius_m": 64.0,
+        "min_radius_m": 44.2,
+        "direction": "left",
+        "angle_deg": 185.8
+      },
+      {
+        "type": "straight",
+        "length_m": 60.0,
+        "start_m": 5656.9,
+        "end_m": 5716.9
+      },
+      {
+        "type": "turn",
+        "length_m": 89.9,
+        "start_m": 5721.9,
+        "end_m": 5811.8,
+        "mean_radius_m": 100.6,
+        "min_radius_m": 79.2,
+        "direction": "right",
+        "angle_deg": 55.0
+      },
+      {
+        "type": "straight",
+        "length_m": 65.0,
+        "start_m": 5816.8,
+        "end_m": 5881.8
+      }
+    ]
+  },
+  "Sochi": {
+    "total_length_m": 5836.1,
+    "num_turns": 14,
+    "longest_straight_m": 1030.0,
+    "tightest_turn_radius_m": 41.0,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 415.1,
+        "start_m": 0.0,
+        "end_m": 415.1
+      },
+      {
+        "type": "turn",
+        "length_m": 50.0,
+        "start_m": 420.1,
+        "end_m": 470.1,
+        "mean_radius_m": 194.1,
+        "min_radius_m": 189.1,
+        "direction": "right",
+        "angle_deg": 6.9
+      },
+      {
+        "type": "straight",
+        "length_m": 665.1,
+        "start_m": 480.1,
+        "end_m": 1145.2
+      },
+      {
+        "type": "turn",
+        "length_m": 124.8,
+        "start_m": 1150.2,
+        "end_m": 1275.0,
+        "mean_radius_m": 81.8,
+        "min_radius_m": 45.6,
+        "direction": "right",
+        "angle_deg": 97.2
+      },
+      {
+        "type": "straight",
+        "length_m": 125.0,
+        "start_m": 1280.0,
+        "end_m": 1404.9
+      },
+      {
+        "type": "turn",
+        "length_m": 194.9,
+        "start_m": 1409.9,
+        "end_m": 1604.8,
+        "mean_radius_m": 173.0,
+        "min_radius_m": 136.7,
+        "direction": "left",
+        "angle_deg": 50.3
+      },
+      {
+        "type": "straight",
+        "length_m": 65.0,
+        "start_m": 1609.8,
+        "end_m": 1674.8
+      },
+      {
+        "type": "turn",
+        "length_m": 169.9,
+        "start_m": 1694.8,
+        "end_m": 1864.7,
+        "mean_radius_m": 178.9,
+        "min_radius_m": 149.2,
+        "direction": "left",
+        "angle_deg": 56.3
+      },
+      {
+        "type": "straight",
+        "length_m": 135.0,
+        "start_m": 1869.7,
+        "end_m": 2004.7
+      },
+      {
+        "type": "turn",
+        "length_m": 94.7,
+        "start_m": 2009.7,
+        "end_m": 2104.4,
+        "mean_radius_m": 68.7,
+        "min_radius_m": 50.2,
+        "direction": "right",
+        "angle_deg": 82.9
+      },
+      {
+        "type": "straight",
+        "length_m": 335.1,
+        "start_m": 2109.4,
+        "end_m": 2444.5
+      },
+      {
+        "type": "turn",
+        "length_m": 99.6,
+        "start_m": 2449.5,
+        "end_m": 2549.0,
+        "mean_radius_m": 65.3,
+        "min_radius_m": 45.4,
+        "direction": "right",
+        "angle_deg": 96.4
+      },
+      {
+        "type": "straight",
+        "length_m": 180.0,
+        "start_m": 2554.0,
+        "end_m": 2734.1
+      },
+      {
+        "type": "turn",
+        "length_m": 45.0,
+        "start_m": 2739.1,
+        "end_m": 2784.0,
+        "mean_radius_m": 166.9,
+        "min_radius_m": 139.0,
+        "direction": "right",
+        "angle_deg": 18.7
+      },
+      {
+        "type": "straight",
+        "length_m": 95.0,
+        "start_m": 2789.0,
+        "end_m": 2884.0
+      },
+      {
+        "type": "turn",
+        "length_m": 79.7,
+        "start_m": 2889.0,
+        "end_m": 2968.7,
+        "mean_radius_m": 70.0,
+        "min_radius_m": 55.9,
+        "direction": "right",
+        "angle_deg": 70.8
+      },
+      {
+        "type": "straight",
+        "length_m": 220.1,
+        "start_m": 2973.7,
+        "end_m": 3193.8
+      },
+      {
+        "type": "turn",
+        "length_m": 159.5,
+        "start_m": 3198.8,
+        "end_m": 3358.3,
+        "mean_radius_m": 97.8,
+        "min_radius_m": 59.3,
+        "direction": "left",
+        "angle_deg": 100.5
+      },
+      {
+        "type": "straight",
+        "length_m": 200.1,
+        "start_m": 3363.3,
+        "end_m": 3563.4
+      },
+      {
+        "type": "turn",
+        "length_m": 84.8,
+        "start_m": 3568.4,
+        "end_m": 3653.2,
+        "mean_radius_m": 62.0,
+        "min_radius_m": 49.2,
+        "direction": "right",
+        "angle_deg": 86.7
+      },
+      {
+        "type": "straight",
+        "length_m": 1030.0,
+        "start_m": 3658.2,
+        "end_m": 4688.1
+      },
+      {
+        "type": "turn",
+        "length_m": 273.9,
+        "start_m": 4693.1,
+        "end_m": 4967.0,
+        "mean_radius_m": 72.2,
+        "min_radius_m": 42.8,
+        "direction": "right",
+        "angle_deg": 212.3
+      },
+      {
+        "type": "straight",
+        "length_m": 85.0,
+        "start_m": 4972.0,
+        "end_m": 5057.0
+      },
+      {
+        "type": "turn",
+        "length_m": 179.5,
+        "start_m": 5062.0,
+        "end_m": 5241.6,
+        "mean_radius_m": 61.5,
+        "min_radius_m": 44.5,
+        "direction": "left",
+        "angle_deg": 183.7
+      },
+      {
+        "type": "straight",
+        "length_m": 285.1,
+        "start_m": 5246.6,
+        "end_m": 5531.7
+      },
+      {
+        "type": "turn",
+        "length_m": 79.7,
+        "start_m": 5536.7,
+        "end_m": 5616.4,
+        "mean_radius_m": 60.6,
+        "min_radius_m": 50.7,
+        "direction": "right",
+        "angle_deg": 81.3
+      },
+      {
+        "type": "straight",
+        "length_m": 65.0,
+        "start_m": 5621.4,
+        "end_m": 5686.4
+      },
+      {
+        "type": "turn",
+        "length_m": 94.7,
+        "start_m": 5691.4,
+        "end_m": 5786.1,
+        "mean_radius_m": 57.2,
+        "min_radius_m": 41.0,
+        "direction": "right",
+        "angle_deg": 99.1
+      },
+      {
+        "type": "straight",
+        "length_m": 45.0,
+        "start_m": 5791.1,
+        "end_m": 5836.1
+      }
+    ]
+  },
+  "Spa": {
+    "total_length_m": 6995.1,
+    "num_turns": 15,
+    "longest_straight_m": 1069.7,
+    "tightest_turn_radius_m": 27.7,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 339.9,
+        "start_m": 0.0,
+        "end_m": 339.9
+      },
+      {
+        "type": "turn",
+        "length_m": 94.5,
+        "start_m": 344.9,
+        "end_m": 439.4,
+        "mean_radius_m": 38.7,
+        "min_radius_m": 27.7,
+        "direction": "right",
+        "angle_deg": 146.5
+      },
+      {
+        "type": "straight",
+        "length_m": 659.7,
+        "start_m": 444.4,
+        "end_m": 1104.0
+      },
+      {
+        "type": "turn",
+        "length_m": 94.9,
+        "start_m": 1109.0,
+        "end_m": 1204.0,
+        "mean_radius_m": 149.4,
+        "min_radius_m": 121.8,
+        "direction": "right",
+        "angle_deg": 39.7
+      },
+      {
+        "type": "straight",
+        "length_m": 60.1,
+        "start_m": 1208.9,
+        "end_m": 1269.0
+      },
+      {
+        "type": "turn",
+        "length_m": 29.9,
+        "start_m": 1274.0,
+        "end_m": 1303.9,
+        "mean_radius_m": 176.4,
+        "min_radius_m": 168.0,
+        "direction": "left",
+        "angle_deg": 15.3
+      },
+      {
+        "type": "straight",
+        "length_m": 1069.7,
+        "start_m": 1308.9,
+        "end_m": 2378.6
+      },
+      {
+        "type": "turn",
+        "length_m": 174.8,
+        "start_m": 2383.6,
+        "end_m": 2558.4,
+        "mean_radius_m": 87.4,
+        "min_radius_m": 55.1,
+        "direction": "right",
+        "angle_deg": 140.0
+      },
+      {
+        "type": "straight",
+        "length_m": 45.0,
+        "start_m": 2563.4,
+        "end_m": 2608.4
+      },
+      {
+        "type": "turn",
+        "length_m": 94.8,
+        "start_m": 2613.4,
+        "end_m": 2708.2,
+        "mean_radius_m": 90.4,
+        "min_radius_m": 64.1,
+        "direction": "right",
+        "angle_deg": 70.0
+      },
+      {
+        "type": "straight",
+        "length_m": 249.9,
+        "start_m": 2713.2,
+        "end_m": 2963.1
+      },
+      {
+        "type": "turn",
+        "length_m": 194.6,
+        "start_m": 2968.1,
+        "end_m": 3162.8,
+        "mean_radius_m": 63.5,
+        "min_radius_m": 47.9,
+        "direction": "right",
+        "angle_deg": 185.0
+      },
+      {
+        "type": "straight",
+        "length_m": 75.0,
+        "start_m": 3167.8,
+        "end_m": 3242.7
+      },
+      {
+        "type": "turn",
+        "length_m": 99.9,
+        "start_m": 3247.7,
+        "end_m": 3347.6,
+        "mean_radius_m": 84.8,
+        "min_radius_m": 60.0,
+        "direction": "left",
+        "angle_deg": 76.2
+      },
+      {
+        "type": "straight",
+        "length_m": 425.0,
+        "start_m": 3352.6,
+        "end_m": 3777.6
+      },
+      {
+        "type": "turn",
+        "length_m": 129.8,
+        "start_m": 3782.6,
+        "end_m": 3912.4,
+        "mean_radius_m": 116.9,
+        "min_radius_m": 90.8,
+        "direction": "left",
+        "angle_deg": 71.7
+      },
+      {
+        "type": "straight",
+        "length_m": 54.9,
+        "start_m": 3917.4,
+        "end_m": 3972.3
+      },
+      {
+        "type": "turn",
+        "length_m": 149.9,
+        "start_m": 3977.3,
+        "end_m": 4127.2,
+        "mean_radius_m": 156.3,
+        "min_radius_m": 144.6,
+        "direction": "left",
+        "angle_deg": 57.0
+      },
+      {
+        "type": "straight",
+        "length_m": 314.9,
+        "start_m": 4132.2,
+        "end_m": 4447.1
+      },
+      {
+        "type": "turn",
+        "length_m": 129.7,
+        "start_m": 4452.1,
+        "end_m": 4581.9,
+        "mean_radius_m": 88.3,
+        "min_radius_m": 66.2,
+        "direction": "right",
+        "angle_deg": 90.7
+      },
+      {
+        "type": "straight",
+        "length_m": 30.1,
+        "start_m": 4586.8,
+        "end_m": 4616.9
+      },
+      {
+        "type": "turn",
+        "length_m": 114.8,
+        "start_m": 4621.9,
+        "end_m": 4736.7,
+        "mean_radius_m": 90.3,
+        "min_radius_m": 72.1,
+        "direction": "left",
+        "angle_deg": 83.3
+      },
+      {
+        "type": "straight",
+        "length_m": 155.0,
+        "start_m": 4741.7,
+        "end_m": 4896.7
+      },
+      {
+        "type": "turn",
+        "length_m": 114.8,
+        "start_m": 4901.7,
+        "end_m": 5016.4,
+        "mean_radius_m": 77.6,
+        "min_radius_m": 49.0,
+        "direction": "right",
+        "angle_deg": 93.8
+      },
+      {
+        "type": "straight",
+        "length_m": 89.9,
+        "start_m": 5021.4,
+        "end_m": 5111.4
+      },
+      {
+        "type": "turn",
+        "length_m": 124.9,
+        "start_m": 5116.4,
+        "end_m": 5241.3,
+        "mean_radius_m": 115.3,
+        "min_radius_m": 98.4,
+        "direction": "right",
+        "angle_deg": 70.8
+      },
+      {
+        "type": "straight",
+        "length_m": 909.7,
+        "start_m": 5246.3,
+        "end_m": 6155.9
+      },
+      {
+        "type": "turn",
+        "length_m": 74.9,
+        "start_m": 6160.9,
+        "end_m": 6235.8,
+        "mean_radius_m": 151.0,
+        "min_radius_m": 133.1,
+        "direction": "left",
+        "angle_deg": 31.5
+      },
+      {
+        "type": "straight",
+        "length_m": 459.9,
+        "start_m": 6240.8,
+        "end_m": 6700.7
+      },
+      {
+        "type": "turn",
+        "length_m": 149.4,
+        "start_m": 6705.7,
+        "end_m": 6855.1,
+        "mean_radius_m": 49.8,
+        "min_radius_m": 30.8,
+        "direction": "right",
+        "angle_deg": 235.3
+      },
+      {
+        "type": "straight",
+        "length_m": 135.0,
+        "start_m": 6860.1,
+        "end_m": 6995.1
+      }
+    ]
+  },
+  "Spielberg": {
+    "total_length_m": 4310.4,
+    "num_turns": 9,
+    "longest_straight_m": 854.5,
+    "tightest_turn_radius_m": 30.9,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 404.8,
+        "start_m": 0.0,
+        "end_m": 404.8
+      },
+      {
+        "type": "turn",
+        "length_m": 74.7,
+        "start_m": 409.8,
+        "end_m": 484.5,
+        "mean_radius_m": 62.4,
+        "min_radius_m": 52.1,
+        "direction": "right",
+        "angle_deg": 77.8
+      },
+      {
+        "type": "straight",
+        "length_m": 854.5,
+        "start_m": 489.4,
+        "end_m": 1343.9
+      },
+      {
+        "type": "turn",
+        "length_m": 84.6,
+        "start_m": 1348.9,
+        "end_m": 1433.5,
+        "mean_radius_m": 39.3,
+        "min_radius_m": 30.9,
+        "direction": "right",
+        "angle_deg": 126.9
+      },
+      {
+        "type": "straight",
+        "length_m": 714.6,
+        "start_m": 1438.5,
+        "end_m": 2153.1
+      },
+      {
+        "type": "turn",
+        "length_m": 109.7,
+        "start_m": 2158.1,
+        "end_m": 2267.8,
+        "mean_radius_m": 53.9,
+        "min_radius_m": 35.8,
+        "direction": "right",
+        "angle_deg": 124.7
+      },
+      {
+        "type": "straight",
+        "length_m": 35.0,
+        "start_m": 2272.8,
+        "end_m": 2307.8
+      },
+      {
+        "type": "turn",
+        "length_m": 74.9,
+        "start_m": 2312.8,
+        "end_m": 2387.7,
+        "mean_radius_m": 186.9,
+        "min_radius_m": 181.0,
+        "direction": "right",
+        "angle_deg": 23.1
+      },
+      {
+        "type": "straight",
+        "length_m": 239.7,
+        "start_m": 2392.7,
+        "end_m": 2632.4
+      },
+      {
+        "type": "turn",
+        "length_m": 184.7,
+        "start_m": 2637.4,
+        "end_m": 2822.1,
+        "mean_radius_m": 90.2,
+        "min_radius_m": 74.4,
+        "direction": "left",
+        "angle_deg": 126.6
+      },
+      {
+        "type": "straight",
+        "length_m": 130.0,
+        "start_m": 2827.1,
+        "end_m": 2957.2
+      },
+      {
+        "type": "turn",
+        "length_m": 154.6,
+        "start_m": 2962.2,
+        "end_m": 3116.7,
+        "mean_radius_m": 90.0,
+        "min_radius_m": 73.2,
+        "direction": "left",
+        "angle_deg": 110.7
+      },
+      {
+        "type": "straight",
+        "length_m": 40.0,
+        "start_m": 3121.7,
+        "end_m": 3161.7
+      },
+      {
+        "type": "turn",
+        "length_m": 89.9,
+        "start_m": 3166.6,
+        "end_m": 3256.5,
+        "mean_radius_m": 171.5,
+        "min_radius_m": 156.4,
+        "direction": "right",
+        "angle_deg": 27.8
+      },
+      {
+        "type": "straight",
+        "length_m": 464.7,
+        "start_m": 3261.5,
+        "end_m": 3726.2
+      },
+      {
+        "type": "turn",
+        "length_m": 104.7,
+        "start_m": 3731.2,
+        "end_m": 3835.9,
+        "mean_radius_m": 93.8,
+        "min_radius_m": 68.9,
+        "direction": "right",
+        "angle_deg": 75.6
+      },
+      {
+        "type": "straight",
+        "length_m": 105.0,
+        "start_m": 3840.9,
+        "end_m": 3945.9
+      },
+      {
+        "type": "turn",
+        "length_m": 84.7,
+        "start_m": 3950.9,
+        "end_m": 4035.6,
+        "mean_radius_m": 71.1,
+        "min_radius_m": 56.5,
+        "direction": "right",
+        "angle_deg": 74.5
+      },
+      {
+        "type": "straight",
+        "length_m": 269.8,
+        "start_m": 4040.6,
+        "end_m": 4310.4
+      }
+    ]
+  },
+  "Suzuka": {
+    "total_length_m": 5797.9,
+    "num_turns": 14,
+    "longest_straight_m": 860.1,
+    "tightest_turn_radius_m": 26.0,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 650.1,
+        "start_m": 0.0,
+        "end_m": 650.1
+      },
+      {
+        "type": "turn",
+        "length_m": 274.8,
+        "start_m": 655.1,
+        "end_m": 929.9,
+        "mean_radius_m": 89.6,
+        "min_radius_m": 57.5,
+        "direction": "right",
+        "angle_deg": 184.1
+      },
+      {
+        "type": "straight",
+        "length_m": 130.0,
+        "start_m": 934.9,
+        "end_m": 1064.9
+      },
+      {
+        "type": "turn",
+        "length_m": 204.9,
+        "start_m": 1069.9,
+        "end_m": 1274.8,
+        "mean_radius_m": 109.8,
+        "min_radius_m": 66.7,
+        "direction": "left",
+        "angle_deg": 119.6
+      },
+      {
+        "type": "straight",
+        "length_m": 45.0,
+        "start_m": 1279.8,
+        "end_m": 1324.8
+      },
+      {
+        "type": "turn",
+        "length_m": 109.8,
+        "start_m": 1329.9,
+        "end_m": 1439.7,
+        "mean_radius_m": 106.5,
+        "min_radius_m": 86.1,
+        "direction": "left",
+        "angle_deg": 68.3
+      },
+      {
+        "type": "straight",
+        "length_m": 30.0,
+        "start_m": 1444.7,
+        "end_m": 1474.7
+      },
+      {
+        "type": "turn",
+        "length_m": 164.9,
+        "start_m": 1479.7,
+        "end_m": 1644.6,
+        "mean_radius_m": 96.9,
+        "min_radius_m": 76.1,
+        "direction": "right",
+        "angle_deg": 107.8
+      },
+      {
+        "type": "straight",
+        "length_m": 40.0,
+        "start_m": 1649.6,
+        "end_m": 1689.6
+      },
+      {
+        "type": "turn",
+        "length_m": 134.9,
+        "start_m": 1694.6,
+        "end_m": 1829.5,
+        "mean_radius_m": 103.6,
+        "min_radius_m": 80.6,
+        "direction": "left",
+        "angle_deg": 82.2
+      },
+      {
+        "type": "straight",
+        "length_m": 130.0,
+        "start_m": 1834.5,
+        "end_m": 1964.5
+      },
+      {
+        "type": "turn",
+        "length_m": 24.9,
+        "start_m": 1969.5,
+        "end_m": 1994.4,
+        "mean_radius_m": 180.1,
+        "min_radius_m": 170.2,
+        "direction": "left",
+        "angle_deg": 8.4
+      },
+      {
+        "type": "straight",
+        "length_m": 260.0,
+        "start_m": 1999.4,
+        "end_m": 2259.4
+      },
+      {
+        "type": "turn",
+        "length_m": 69.9,
+        "start_m": 2264.4,
+        "end_m": 2334.3,
+        "mean_radius_m": 100.1,
+        "min_radius_m": 89.2,
+        "direction": "right",
+        "angle_deg": 45.6
+      },
+      {
+        "type": "straight",
+        "length_m": 70.0,
+        "start_m": 2339.3,
+        "end_m": 2409.3
+      },
+      {
+        "type": "turn",
+        "length_m": 84.7,
+        "start_m": 2414.3,
+        "end_m": 2499.0,
+        "mean_radius_m": 63.3,
+        "min_radius_m": 50.0,
+        "direction": "right",
+        "angle_deg": 83.9
+      },
+      {
+        "type": "straight",
+        "length_m": 235.0,
+        "start_m": 2504.0,
+        "end_m": 2739.0
+      },
+      {
+        "type": "turn",
+        "length_m": 60.0,
+        "start_m": 2744.0,
+        "end_m": 2804.0,
+        "mean_radius_m": 149.8,
+        "min_radius_m": 138.1,
+        "direction": "right",
+        "angle_deg": 28.0
+      },
+      {
+        "type": "straight",
+        "length_m": 50.0,
+        "start_m": 2809.0,
+        "end_m": 2859.0
+      },
+      {
+        "type": "turn",
+        "length_m": 114.7,
+        "start_m": 2864.0,
+        "end_m": 2978.7,
+        "mean_radius_m": 40.5,
+        "min_radius_m": 26.0,
+        "direction": "left",
+        "angle_deg": 177.4
+      },
+      {
+        "type": "straight",
+        "length_m": 135.0,
+        "start_m": 2983.7,
+        "end_m": 3118.7
+      },
+      {
+        "type": "turn",
+        "length_m": 109.9,
+        "start_m": 3123.7,
+        "end_m": 3233.6,
+        "mean_radius_m": 164.8,
+        "min_radius_m": 123.9,
+        "direction": "right",
+        "angle_deg": 42.2
+      },
+      {
+        "type": "straight",
+        "length_m": 520.0,
+        "start_m": 3238.6,
+        "end_m": 3758.6
+      },
+      {
+        "type": "turn",
+        "length_m": 309.8,
+        "start_m": 3763.6,
+        "end_m": 4073.4,
+        "mean_radius_m": 92.3,
+        "min_radius_m": 59.7,
+        "direction": "left",
+        "angle_deg": 199.9
+      },
+      {
+        "type": "straight",
+        "length_m": 860.1,
+        "start_m": 4078.4,
+        "end_m": 4938.5
+      },
+      {
+        "type": "turn",
+        "length_m": 64.9,
+        "start_m": 4943.5,
+        "end_m": 5008.4,
+        "mean_radius_m": 140.4,
+        "min_radius_m": 117.5,
+        "direction": "left",
+        "angle_deg": 34.4
+      },
+      {
+        "type": "straight",
+        "length_m": 330.0,
+        "start_m": 5013.5,
+        "end_m": 5343.4
+      },
+      {
+        "type": "turn",
+        "length_m": 314.5,
+        "start_m": 5348.4,
+        "end_m": 5662.9,
+        "mean_radius_m": 100.9,
+        "min_radius_m": 50.4,
+        "direction": "right",
+        "angle_deg": 220.4
+      },
+      {
+        "type": "straight",
+        "length_m": 130.0,
+        "start_m": 5667.9,
+        "end_m": 5797.9
+      }
+    ]
+  },
+  "YasMarina": {
+    "total_length_m": 5541.6,
+    "num_turns": 14,
+    "longest_straight_m": 1125.4,
+    "tightest_turn_radius_m": 23.1,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 355.2,
+        "start_m": 0.0,
+        "end_m": 355.2
+      },
+      {
+        "type": "turn",
+        "length_m": 99.7,
+        "start_m": 360.2,
+        "end_m": 459.9,
+        "mean_radius_m": 66.1,
+        "min_radius_m": 45.2,
+        "direction": "left",
+        "angle_deg": 95.7
+      },
+      {
+        "type": "straight",
+        "length_m": 150.1,
+        "start_m": 465.0,
+        "end_m": 615.1
+      },
+      {
+        "type": "turn",
+        "length_m": 75.0,
+        "start_m": 620.0,
+        "end_m": 695.0,
+        "mean_radius_m": 83.1,
+        "min_radius_m": 70.5,
+        "direction": "left",
+        "angle_deg": 60.2
+      },
+      {
+        "type": "straight",
+        "length_m": 64.9,
+        "start_m": 700.0,
+        "end_m": 765.0
+      },
+      {
+        "type": "turn",
+        "length_m": 179.9,
+        "start_m": 769.9,
+        "end_m": 949.9,
+        "mean_radius_m": 145.5,
+        "min_radius_m": 102.9,
+        "direction": "right",
+        "angle_deg": 59.4
+      },
+      {
+        "type": "straight",
+        "length_m": 340.0,
+        "start_m": 954.9,
+        "end_m": 1294.9
+      },
+      {
+        "type": "turn",
+        "length_m": 288.8,
+        "start_m": 1299.9,
+        "end_m": 1588.7,
+        "mean_radius_m": 53.2,
+        "min_radius_m": 23.1,
+        "direction": "left",
+        "angle_deg": 349.1
+      },
+      {
+        "type": "straight",
+        "length_m": 1125.4,
+        "start_m": 1593.7,
+        "end_m": 2719.1
+      },
+      {
+        "type": "turn",
+        "length_m": 149.2,
+        "start_m": 2724.1,
+        "end_m": 2873.4,
+        "mean_radius_m": 49.1,
+        "min_radius_m": 35.1,
+        "direction": "left",
+        "angle_deg": 196.3
+      },
+      {
+        "type": "straight",
+        "length_m": 875.2,
+        "start_m": 2878.3,
+        "end_m": 3753.5
+      },
+      {
+        "type": "turn",
+        "length_m": 184.3,
+        "start_m": 3758.5,
+        "end_m": 3942.9,
+        "mean_radius_m": 59.7,
+        "min_radius_m": 38.0,
+        "direction": "left",
+        "angle_deg": 246.1
+      },
+      {
+        "type": "straight",
+        "length_m": 65.0,
+        "start_m": 3947.9,
+        "end_m": 4012.9
+      },
+      {
+        "type": "turn",
+        "length_m": 74.5,
+        "start_m": 4017.9,
+        "end_m": 4092.4,
+        "mean_radius_m": 44.6,
+        "min_radius_m": 38.6,
+        "direction": "left",
+        "angle_deg": 96.8
+      },
+      {
+        "type": "straight",
+        "length_m": 210.1,
+        "start_m": 4097.4,
+        "end_m": 4307.5
+      },
+      {
+        "type": "turn",
+        "length_m": 65.0,
+        "start_m": 4312.5,
+        "end_m": 4377.5,
+        "mean_radius_m": 115.8,
+        "min_radius_m": 101.4,
+        "direction": "right",
+        "angle_deg": 40.5
+      },
+      {
+        "type": "straight",
+        "length_m": 80.0,
+        "start_m": 4382.5,
+        "end_m": 4462.5
+      },
+      {
+        "type": "turn",
+        "length_m": 70.0,
+        "start_m": 4467.5,
+        "end_m": 4537.5,
+        "mean_radius_m": 110.0,
+        "min_radius_m": 95.2,
+        "direction": "right",
+        "angle_deg": 44.3
+      },
+      {
+        "type": "straight",
+        "length_m": 40.0,
+        "start_m": 4542.5,
+        "end_m": 4582.5
+      },
+      {
+        "type": "turn",
+        "length_m": 79.6,
+        "start_m": 4587.5,
+        "end_m": 4667.1,
+        "mean_radius_m": 49.6,
+        "min_radius_m": 41.6,
+        "direction": "right",
+        "angle_deg": 93.8
+      },
+      {
+        "type": "straight",
+        "length_m": 30.0,
+        "start_m": 4672.1,
+        "end_m": 4702.2
+      },
+      {
+        "type": "turn",
+        "length_m": 74.7,
+        "start_m": 4707.2,
+        "end_m": 4781.9,
+        "mean_radius_m": 56.3,
+        "min_radius_m": 50.0,
+        "direction": "left",
+        "angle_deg": 81.5
+      },
+      {
+        "type": "straight",
+        "length_m": 35.1,
+        "start_m": 4786.9,
+        "end_m": 4821.9
+      },
+      {
+        "type": "turn",
+        "length_m": 84.7,
+        "start_m": 4826.9,
+        "end_m": 4911.6,
+        "mean_radius_m": 57.5,
+        "min_radius_m": 46.4,
+        "direction": "left",
+        "angle_deg": 82.0
+      },
+      {
+        "type": "straight",
+        "length_m": 195.0,
+        "start_m": 4916.7,
+        "end_m": 5111.7
+      },
+      {
+        "type": "turn",
+        "length_m": 89.9,
+        "start_m": 5116.7,
+        "end_m": 5206.6,
+        "mean_radius_m": 82.5,
+        "min_radius_m": 60.3,
+        "direction": "right",
+        "angle_deg": 70.5
+      },
+      {
+        "type": "straight",
+        "length_m": 110.1,
+        "start_m": 5211.6,
+        "end_m": 5321.7
+      },
+      {
+        "type": "turn",
+        "length_m": 109.8,
+        "start_m": 5326.7,
+        "end_m": 5436.5,
+        "mean_radius_m": 62.8,
+        "min_radius_m": 42.7,
+        "direction": "right",
+        "angle_deg": 111.5
+      },
+      {
+        "type": "straight",
+        "length_m": 100.0,
+        "start_m": 5441.5,
+        "end_m": 5541.6
+      }
+    ]
+  },
+  "Zandvoort": {
+    "total_length_m": 4311.5,
+    "num_turns": 12,
+    "longest_straight_m": 454.9,
+    "tightest_turn_radius_m": 34.1,
+    "segments": [
+      {
+        "type": "straight",
+        "length_m": 325.0,
+        "start_m": 0.0,
+        "end_m": 325.0
+      },
+      {
+        "type": "turn",
+        "length_m": 159.7,
+        "start_m": 330.0,
+        "end_m": 489.7,
+        "mean_radius_m": 54.1,
+        "min_radius_m": 39.1,
+        "direction": "right",
+        "angle_deg": 179.0
+      },
+      {
+        "type": "straight",
+        "length_m": 189.9,
+        "start_m": 494.7,
+        "end_m": 684.6
+      },
+      {
+        "type": "turn",
+        "length_m": 95.0,
+        "start_m": 689.7,
+        "end_m": 784.6,
+        "mean_radius_m": 89.9,
+        "min_radius_m": 63.2,
+        "direction": "right",
+        "angle_deg": 70.8
+      },
+      {
+        "type": "straight",
+        "length_m": 34.8,
+        "start_m": 789.6,
+        "end_m": 824.5
+      },
+      {
+        "type": "turn",
+        "length_m": 149.7,
+        "start_m": 829.5,
+        "end_m": 979.2,
+        "mean_radius_m": 50.6,
+        "min_radius_m": 35.6,
+        "direction": "left",
+        "angle_deg": 183.9
+      },
+      {
+        "type": "straight",
+        "length_m": 309.9,
+        "start_m": 984.2,
+        "end_m": 1294.1
+      },
+      {
+        "type": "turn",
+        "length_m": 64.9,
+        "start_m": 1299.1,
+        "end_m": 1364.0,
+        "mean_radius_m": 161.2,
+        "min_radius_m": 133.9,
+        "direction": "left",
+        "angle_deg": 27.4
+      },
+      {
+        "type": "straight",
+        "length_m": 105.0,
+        "start_m": 1369.0,
+        "end_m": 1474.0
+      },
+      {
+        "type": "turn",
+        "length_m": 50.0,
+        "start_m": 1479.0,
+        "end_m": 1529.0,
+        "mean_radius_m": 181.2,
+        "min_radius_m": 167.8,
+        "direction": "right",
+        "angle_deg": 14.7
+      },
+      {
+        "type": "straight",
+        "length_m": 135.0,
+        "start_m": 1534.0,
+        "end_m": 1668.9
+      },
+      {
+        "type": "turn",
+        "length_m": 204.8,
+        "start_m": 1673.9,
+        "end_m": 1878.8,
+        "mean_radius_m": 109.6,
+        "min_radius_m": 96.5,
+        "direction": "right",
+        "angle_deg": 113.5
+      },
+      {
+        "type": "straight",
+        "length_m": 180.0,
+        "start_m": 1883.7,
+        "end_m": 2063.7
+      },
+      {
+        "type": "turn",
+        "length_m": 99.8,
+        "start_m": 2068.7,
+        "end_m": 2168.5,
+        "mean_radius_m": 87.4,
+        "min_radius_m": 60.0,
+        "direction": "right",
+        "angle_deg": 69.3
+      },
+      {
+        "type": "straight",
+        "length_m": 30.0,
+        "start_m": 2173.5,
+        "end_m": 2203.5
+      },
+      {
+        "type": "turn",
+        "length_m": 209.7,
+        "start_m": 2208.5,
+        "end_m": 2418.2,
+        "mean_radius_m": 80.9,
+        "min_radius_m": 41.0,
+        "direction": "right",
+        "angle_deg": 142.7
+      },
+      {
+        "type": "straight",
+        "length_m": 79.9,
+        "start_m": 2423.2,
+        "end_m": 2503.1
+      },
+      {
+        "type": "turn",
+        "length_m": 169.7,
+        "start_m": 2508.2,
+        "end_m": 2677.8,
+        "mean_radius_m": 65.9,
+        "min_radius_m": 46.9,
+        "direction": "left",
+        "angle_deg": 156.0
+      },
+      {
+        "type": "straight",
+        "length_m": 454.9,
+        "start_m": 2682.8,
+        "end_m": 3137.7
+      },
+      {
+        "type": "turn",
+        "length_m": 189.3,
+        "start_m": 3142.7,
+        "end_m": 3332.0,
+        "mean_radius_m": 53.5,
+        "min_radius_m": 34.1,
+        "direction": "right",
+        "angle_deg": 239.3
+      },
+      {
+        "type": "straight",
+        "length_m": 200.0,
+        "start_m": 3337.0,
+        "end_m": 3537.0
+      },
+      {
+        "type": "turn",
+        "length_m": 124.7,
+        "start_m": 3542.0,
+        "end_m": 3666.7,
+        "mean_radius_m": 80.2,
+        "min_radius_m": 53.5,
+        "direction": "right",
+        "angle_deg": 97.5
+      },
+      {
+        "type": "straight",
+        "length_m": 60.0,
+        "start_m": 3671.7,
+        "end_m": 3731.7
+      },
+      {
+        "type": "turn",
+        "length_m": 234.9,
+        "start_m": 3736.7,
+        "end_m": 3971.6,
+        "mean_radius_m": 140.8,
+        "min_radius_m": 130.3,
+        "direction": "right",
+        "angle_deg": 98.1
+      },
+      {
+        "type": "straight",
+        "length_m": 334.9,
+        "start_m": 3976.6,
+        "end_m": 4311.5
+      }
+    ]
+  }
+}
